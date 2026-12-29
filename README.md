@@ -14,4 +14,9 @@ I have just completed the implementation, and tested with some data. Plotted the
 
 ![Cost Score](f1-linear-regression-onevar/figures/descent_alpha_0.05_testdata.png)
 
+## Fastest time by driver :)
+```python
+fastest_laps = df.groupby("Driver", as_index=False)["LapTimeSec"].min()
+```
+
 ![Fastest Laps Per Driver](f1-linear-regression-onevar/figures/fastest_laps_driver.png)
