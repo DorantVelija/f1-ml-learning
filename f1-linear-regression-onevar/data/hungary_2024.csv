@@ -1,0 +1,1234 @@
+Race,Driver,Team,LapNumber,Compound,TyreLife,LapTimeSec,TrackTemp,AirTemp,GapToMedian
+Hungarian Grand Prix,ALB,Williams,2,SOFT,2,86.441,44.6,29.0,2.06
+Hungarian Grand Prix,ALB,Williams,3,SOFT,3,86.583,44.6,28.9,2.202
+Hungarian Grand Prix,ALB,Williams,4,SOFT,4,85.933,46.8,28.8,1.552
+Hungarian Grand Prix,ALB,Williams,5,SOFT,5,86.179,46.8,28.8,1.798
+Hungarian Grand Prix,ALB,Williams,8,HARD,2,84.624,47.5,28.9,0.243
+Hungarian Grand Prix,ALB,Williams,9,HARD,3,84.892,46.8,28.8,0.511
+Hungarian Grand Prix,ALB,Williams,10,HARD,4,85.111,46.5,28.8,0.73
+Hungarian Grand Prix,ALB,Williams,11,HARD,5,84.572,45.0,28.9,0.191
+Hungarian Grand Prix,ALB,Williams,12,HARD,6,84.889,43.9,29.0,0.508
+Hungarian Grand Prix,ALB,Williams,13,HARD,7,85.381,43.4,29.0,1.0
+Hungarian Grand Prix,ALB,Williams,14,HARD,8,85.068,44.1,28.9,0.687
+Hungarian Grand Prix,ALB,Williams,15,HARD,9,85.132,44.1,28.8,0.751
+Hungarian Grand Prix,ALB,Williams,16,HARD,10,85.501,42.7,28.9,1.12
+Hungarian Grand Prix,ALB,Williams,17,HARD,11,85.944,44.4,28.9,1.563
+Hungarian Grand Prix,ALB,Williams,18,HARD,12,86.837,45.2,28.9,2.456
+Hungarian Grand Prix,ALB,Williams,19,HARD,13,85.651,45.1,29.0,1.27
+Hungarian Grand Prix,ALB,Williams,20,HARD,14,85.197,44.5,29.3,0.816
+Hungarian Grand Prix,ALB,Williams,21,HARD,15,85.39,44.1,29.3,1.009
+Hungarian Grand Prix,ALB,Williams,22,HARD,16,85.124,43.6,29.2,0.743
+Hungarian Grand Prix,ALB,Williams,23,HARD,17,85.347,42.3,29.2,0.966
+Hungarian Grand Prix,ALB,Williams,24,HARD,18,85.586,42.1,29.1,1.205
+Hungarian Grand Prix,ALB,Williams,25,HARD,19,85.538,40.9,29.0,1.157
+Hungarian Grand Prix,ALB,Williams,26,HARD,20,85.84,40.8,28.9,1.459
+Hungarian Grand Prix,ALB,Williams,27,HARD,21,85.857,40.9,28.8,1.476
+Hungarian Grand Prix,ALB,Williams,28,HARD,22,86.009,40.9,28.7,1.628
+Hungarian Grand Prix,ALB,Williams,31,HARD,2,83.93,40.7,28.6,-0.451
+Hungarian Grand Prix,ALB,Williams,32,HARD,3,84.035,40.4,28.6,-0.346
+Hungarian Grand Prix,ALB,Williams,33,HARD,4,84.029,40.9,28.7,-0.352
+Hungarian Grand Prix,ALB,Williams,34,HARD,5,84.261,40.9,28.8,-0.12
+Hungarian Grand Prix,ALB,Williams,35,HARD,6,84.765,41.6,28.9,0.384
+Hungarian Grand Prix,ALB,Williams,36,HARD,7,84.432,43.8,29.3,0.051
+Hungarian Grand Prix,ALB,Williams,37,HARD,8,84.292,44.5,29.3,-0.089
+Hungarian Grand Prix,ALB,Williams,38,HARD,9,84.148,44.8,29.4,-0.233
+Hungarian Grand Prix,ALB,Williams,39,HARD,10,84.249,45.6,29.4,-0.132
+Hungarian Grand Prix,ALB,Williams,40,HARD,11,84.285,46.3,29.5,-0.096
+Hungarian Grand Prix,ALB,Williams,41,HARD,12,84.311,46.1,29.6,-0.07
+Hungarian Grand Prix,ALB,Williams,42,HARD,13,84.048,46.2,29.7,-0.333
+Hungarian Grand Prix,ALB,Williams,43,HARD,14,84.127,46.6,29.8,-0.254
+Hungarian Grand Prix,ALB,Williams,44,HARD,15,84.795,46.7,29.8,0.414
+Hungarian Grand Prix,ALB,Williams,45,HARD,16,84.787,46.6,29.7,0.406
+Hungarian Grand Prix,ALB,Williams,46,HARD,17,84.412,47.0,29.6,0.031
+Hungarian Grand Prix,ALB,Williams,47,HARD,18,85.058,47.1,29.6,0.677
+Hungarian Grand Prix,ALB,Williams,48,HARD,19,84.674,46.1,29.7,0.293
+Hungarian Grand Prix,ALB,Williams,49,HARD,20,84.357,45.1,29.5,-0.024
+Hungarian Grand Prix,ALB,Williams,50,HARD,21,84.307,46.1,29.3,-0.074
+Hungarian Grand Prix,ALB,Williams,51,HARD,22,84.193,46.4,29.2,-0.188
+Hungarian Grand Prix,ALB,Williams,52,HARD,23,84.061,44.9,29.2,-0.32
+Hungarian Grand Prix,ALB,Williams,53,HARD,24,84.015,44.9,29.1,-0.366
+Hungarian Grand Prix,ALB,Williams,54,HARD,25,83.998,45.2,29.1,-0.383
+Hungarian Grand Prix,ALB,Williams,55,HARD,26,83.993,44.2,29.0,-0.388
+Hungarian Grand Prix,ALB,Williams,56,HARD,27,85.799,43.9,29.0,1.418
+Hungarian Grand Prix,ALB,Williams,57,HARD,28,86.179,44.9,29.1,1.798
+Hungarian Grand Prix,ALB,Williams,58,HARD,29,84.451,45.8,29.4,0.07
+Hungarian Grand Prix,ALB,Williams,59,HARD,30,84.64,46.3,29.4,0.259
+Hungarian Grand Prix,ALB,Williams,60,HARD,31,84.594,46.4,29.6,0.213
+Hungarian Grand Prix,ALB,Williams,61,HARD,32,84.153,46.5,29.8,-0.228
+Hungarian Grand Prix,ALB,Williams,63,HARD,34,89.563,46.7,30.1,5.182
+Hungarian Grand Prix,ALB,Williams,64,HARD,35,85.703,47.3,30.1,1.322
+Hungarian Grand Prix,ALB,Williams,65,HARD,36,85.075,47.6,30.1,0.694
+Hungarian Grand Prix,ALB,Williams,66,HARD,37,84.974,48.2,30.0,0.593
+Hungarian Grand Prix,ALB,Williams,67,HARD,38,84.987,48.2,30.0,0.606
+Hungarian Grand Prix,ALB,Williams,68,HARD,39,84.98,48.3,30.1,0.599
+Hungarian Grand Prix,ALB,Williams,69,HARD,40,84.86,48.1,30.3,0.479
+Hungarian Grand Prix,ALO,Aston Martin,2,SOFT,4,86.085,44.6,29.0,1.704
+Hungarian Grand Prix,ALO,Aston Martin,3,SOFT,5,86.908,44.6,28.9,2.527
+Hungarian Grand Prix,ALO,Aston Martin,4,SOFT,6,86.009,46.8,28.8,1.628
+Hungarian Grand Prix,ALO,Aston Martin,5,SOFT,7,85.978,46.8,28.8,1.597
+Hungarian Grand Prix,ALO,Aston Martin,6,SOFT,8,85.854,46.7,28.9,1.473
+Hungarian Grand Prix,ALO,Aston Martin,9,MEDIUM,3,84.968,46.8,28.8,0.587
+Hungarian Grand Prix,ALO,Aston Martin,10,MEDIUM,4,85.175,46.5,28.8,0.794
+Hungarian Grand Prix,ALO,Aston Martin,11,MEDIUM,5,84.631,45.0,28.9,0.25
+Hungarian Grand Prix,ALO,Aston Martin,12,MEDIUM,6,84.813,43.9,29.0,0.432
+Hungarian Grand Prix,ALO,Aston Martin,13,MEDIUM,7,85.408,43.4,29.0,1.027
+Hungarian Grand Prix,ALO,Aston Martin,14,MEDIUM,8,84.94,44.1,28.9,0.559
+Hungarian Grand Prix,ALO,Aston Martin,15,MEDIUM,9,85.375,44.1,28.8,0.994
+Hungarian Grand Prix,ALO,Aston Martin,16,MEDIUM,10,85.567,42.7,28.9,1.186
+Hungarian Grand Prix,ALO,Aston Martin,17,MEDIUM,11,85.636,44.4,28.9,1.255
+Hungarian Grand Prix,ALO,Aston Martin,18,MEDIUM,12,84.987,45.2,28.9,0.606
+Hungarian Grand Prix,ALO,Aston Martin,19,MEDIUM,13,85.083,45.1,29.0,0.702
+Hungarian Grand Prix,ALO,Aston Martin,20,MEDIUM,14,84.807,44.5,29.3,0.426
+Hungarian Grand Prix,ALO,Aston Martin,21,MEDIUM,15,85.217,44.1,29.3,0.836
+Hungarian Grand Prix,ALO,Aston Martin,22,MEDIUM,16,85.159,43.6,29.2,0.778
+Hungarian Grand Prix,ALO,Aston Martin,23,MEDIUM,17,85.898,42.3,29.2,1.517
+Hungarian Grand Prix,ALO,Aston Martin,24,MEDIUM,18,85.935,42.1,29.1,1.554
+Hungarian Grand Prix,ALO,Aston Martin,25,MEDIUM,19,85.379,40.9,29.0,0.998
+Hungarian Grand Prix,ALO,Aston Martin,26,MEDIUM,20,85.889,40.8,28.9,1.508
+Hungarian Grand Prix,ALO,Aston Martin,27,MEDIUM,21,84.703,40.9,28.8,0.322
+Hungarian Grand Prix,ALO,Aston Martin,28,MEDIUM,22,86.242,40.9,28.7,1.861
+Hungarian Grand Prix,ALO,Aston Martin,29,MEDIUM,23,83.792,41.0,28.6,-0.589
+Hungarian Grand Prix,ALO,Aston Martin,30,MEDIUM,24,84.341,41.0,28.7,-0.04
+Hungarian Grand Prix,ALO,Aston Martin,31,MEDIUM,25,84.322,40.7,28.6,-0.059
+Hungarian Grand Prix,ALO,Aston Martin,32,MEDIUM,26,84.056,40.4,28.6,-0.325
+Hungarian Grand Prix,ALO,Aston Martin,33,MEDIUM,27,84.402,40.9,28.7,0.021
+Hungarian Grand Prix,ALO,Aston Martin,34,MEDIUM,28,84.709,40.9,28.8,0.328
+Hungarian Grand Prix,ALO,Aston Martin,35,MEDIUM,29,84.71,41.6,28.9,0.329
+Hungarian Grand Prix,ALO,Aston Martin,36,MEDIUM,30,84.698,43.8,29.3,0.317
+Hungarian Grand Prix,ALO,Aston Martin,39,HARD,3,83.576,45.6,29.4,-0.805
+Hungarian Grand Prix,ALO,Aston Martin,40,HARD,4,83.791,46.3,29.5,-0.59
+Hungarian Grand Prix,ALO,Aston Martin,41,HARD,5,83.903,46.1,29.6,-0.478
+Hungarian Grand Prix,ALO,Aston Martin,42,HARD,6,83.46,46.2,29.7,-0.921
+Hungarian Grand Prix,ALO,Aston Martin,43,HARD,7,84.047,46.6,29.8,-0.334
+Hungarian Grand Prix,ALO,Aston Martin,44,HARD,8,84.076,46.7,29.8,-0.305
+Hungarian Grand Prix,ALO,Aston Martin,45,HARD,9,83.627,46.6,29.7,-0.754
+Hungarian Grand Prix,ALO,Aston Martin,46,HARD,10,83.766,47.0,29.6,-0.615
+Hungarian Grand Prix,ALO,Aston Martin,47,HARD,11,83.73,47.1,29.6,-0.651
+Hungarian Grand Prix,ALO,Aston Martin,48,HARD,12,83.881,46.1,29.7,-0.5
+Hungarian Grand Prix,ALO,Aston Martin,49,HARD,13,83.63,45.1,29.5,-0.751
+Hungarian Grand Prix,ALO,Aston Martin,50,HARD,14,83.483,46.1,29.3,-0.898
+Hungarian Grand Prix,ALO,Aston Martin,51,HARD,15,83.432,46.4,29.2,-0.949
+Hungarian Grand Prix,ALO,Aston Martin,52,HARD,16,83.063,44.9,29.2,-1.318
+Hungarian Grand Prix,ALO,Aston Martin,53,HARD,17,83.14,44.9,29.1,-1.241
+Hungarian Grand Prix,ALO,Aston Martin,54,HARD,18,83.166,45.2,29.1,-1.215
+Hungarian Grand Prix,ALO,Aston Martin,55,HARD,19,83.108,44.2,29.0,-1.273
+Hungarian Grand Prix,ALO,Aston Martin,56,HARD,20,83.327,43.9,29.0,-1.054
+Hungarian Grand Prix,ALO,Aston Martin,57,HARD,21,83.326,44.9,29.1,-1.055
+Hungarian Grand Prix,ALO,Aston Martin,58,HARD,22,83.289,45.8,29.4,-1.092
+Hungarian Grand Prix,ALO,Aston Martin,59,HARD,23,83.64,46.3,29.4,-0.741
+Hungarian Grand Prix,ALO,Aston Martin,60,HARD,24,83.75,46.4,29.6,-0.631
+Hungarian Grand Prix,ALO,Aston Martin,61,HARD,25,83.996,46.5,29.8,-0.385
+Hungarian Grand Prix,ALO,Aston Martin,63,HARD,27,84.2,46.7,30.1,-0.181
+Hungarian Grand Prix,ALO,Aston Martin,64,HARD,28,84.687,47.3,30.1,0.306
+Hungarian Grand Prix,ALO,Aston Martin,65,HARD,29,85.916,47.6,30.1,1.535
+Hungarian Grand Prix,ALO,Aston Martin,66,HARD,30,84.581,48.2,30.0,0.2
+Hungarian Grand Prix,ALO,Aston Martin,67,HARD,31,84.169,48.2,30.0,-0.212
+Hungarian Grand Prix,ALO,Aston Martin,68,HARD,32,84.092,48.3,30.1,-0.289
+Hungarian Grand Prix,ALO,Aston Martin,69,HARD,33,84.08,48.1,30.3,-0.301
+Hungarian Grand Prix,ALO,Aston Martin,70,HARD,34,85.448,48.1,30.3,1.067
+Hungarian Grand Prix,BOT,Kick Sauber,2,MEDIUM,3,86.578,44.6,29.0,2.197
+Hungarian Grand Prix,BOT,Kick Sauber,3,MEDIUM,4,86.586,44.6,28.9,2.205
+Hungarian Grand Prix,BOT,Kick Sauber,4,MEDIUM,5,86.343,46.8,28.8,1.962
+Hungarian Grand Prix,BOT,Kick Sauber,5,MEDIUM,6,86.207,46.8,28.8,1.826
+Hungarian Grand Prix,BOT,Kick Sauber,6,MEDIUM,7,86.02,46.7,28.9,1.639
+Hungarian Grand Prix,BOT,Kick Sauber,7,MEDIUM,8,84.968,47.4,28.9,0.587
+Hungarian Grand Prix,BOT,Kick Sauber,8,MEDIUM,9,85.188,47.5,28.9,0.807
+Hungarian Grand Prix,BOT,Kick Sauber,9,MEDIUM,10,84.876,46.8,28.8,0.495
+Hungarian Grand Prix,BOT,Kick Sauber,10,MEDIUM,11,85.01,46.5,28.8,0.629
+Hungarian Grand Prix,BOT,Kick Sauber,11,MEDIUM,12,85.15,45.0,28.9,0.769
+Hungarian Grand Prix,BOT,Kick Sauber,12,MEDIUM,13,84.969,43.9,29.0,0.588
+Hungarian Grand Prix,BOT,Kick Sauber,13,MEDIUM,14,85.277,43.4,29.0,0.896
+Hungarian Grand Prix,BOT,Kick Sauber,14,MEDIUM,15,85.625,44.1,28.9,1.244
+Hungarian Grand Prix,BOT,Kick Sauber,15,MEDIUM,16,85.161,44.1,28.8,0.78
+Hungarian Grand Prix,BOT,Kick Sauber,18,HARD,2,85.976,45.2,28.9,1.595
+Hungarian Grand Prix,BOT,Kick Sauber,19,HARD,3,84.819,45.1,29.0,0.438
+Hungarian Grand Prix,BOT,Kick Sauber,20,HARD,4,84.916,44.5,29.3,0.535
+Hungarian Grand Prix,BOT,Kick Sauber,21,HARD,5,85.457,44.1,29.3,1.076
+Hungarian Grand Prix,BOT,Kick Sauber,22,HARD,6,85.587,43.6,29.2,1.206
+Hungarian Grand Prix,BOT,Kick Sauber,23,HARD,7,85.409,42.3,29.2,1.028
+Hungarian Grand Prix,BOT,Kick Sauber,24,HARD,8,85.655,42.1,29.1,1.274
+Hungarian Grand Prix,BOT,Kick Sauber,25,HARD,9,85.569,40.9,29.0,1.188
+Hungarian Grand Prix,BOT,Kick Sauber,26,HARD,10,85.639,40.8,28.9,1.258
+Hungarian Grand Prix,BOT,Kick Sauber,27,HARD,11,85.775,40.9,28.8,1.394
+Hungarian Grand Prix,BOT,Kick Sauber,28,HARD,12,85.72,40.9,28.7,1.339
+Hungarian Grand Prix,BOT,Kick Sauber,29,HARD,13,85.096,41.0,28.6,0.715
+Hungarian Grand Prix,BOT,Kick Sauber,30,HARD,14,86.551,41.0,28.7,2.17
+Hungarian Grand Prix,BOT,Kick Sauber,31,HARD,15,85.593,40.7,28.6,1.212
+Hungarian Grand Prix,BOT,Kick Sauber,32,HARD,16,85.438,40.4,28.6,1.057
+Hungarian Grand Prix,BOT,Kick Sauber,33,HARD,17,85.546,40.9,28.7,1.165
+Hungarian Grand Prix,BOT,Kick Sauber,34,HARD,18,85.61,40.9,28.8,1.229
+Hungarian Grand Prix,BOT,Kick Sauber,35,HARD,19,83.887,41.6,28.9,-0.494
+Hungarian Grand Prix,BOT,Kick Sauber,36,HARD,20,84.677,43.8,29.3,0.296
+Hungarian Grand Prix,BOT,Kick Sauber,37,HARD,21,84.825,44.5,29.3,0.444
+Hungarian Grand Prix,BOT,Kick Sauber,38,HARD,22,84.954,44.8,29.4,0.573
+Hungarian Grand Prix,BOT,Kick Sauber,39,HARD,23,85.136,45.6,29.4,0.755
+Hungarian Grand Prix,BOT,Kick Sauber,40,HARD,24,84.973,46.3,29.5,0.592
+Hungarian Grand Prix,BOT,Kick Sauber,41,HARD,25,85.082,46.1,29.6,0.701
+Hungarian Grand Prix,BOT,Kick Sauber,42,HARD,26,85.871,46.2,29.7,1.49
+Hungarian Grand Prix,BOT,Kick Sauber,43,HARD,27,85.395,46.6,29.8,1.014
+Hungarian Grand Prix,BOT,Kick Sauber,44,HARD,28,86.967,46.7,29.8,2.586
+Hungarian Grand Prix,BOT,Kick Sauber,47,HARD,2,83.218,47.1,29.6,-1.163
+Hungarian Grand Prix,BOT,Kick Sauber,48,HARD,3,84.845,46.1,29.7,0.464
+Hungarian Grand Prix,BOT,Kick Sauber,49,HARD,4,85.509,45.1,29.5,1.128
+Hungarian Grand Prix,BOT,Kick Sauber,50,HARD,5,83.411,46.1,29.3,-0.97
+Hungarian Grand Prix,BOT,Kick Sauber,51,HARD,6,83.042,46.4,29.2,-1.339
+Hungarian Grand Prix,BOT,Kick Sauber,52,HARD,7,82.792,44.9,29.2,-1.589
+Hungarian Grand Prix,BOT,Kick Sauber,53,HARD,8,82.894,44.9,29.1,-1.487
+Hungarian Grand Prix,BOT,Kick Sauber,54,HARD,9,83.44,45.2,29.1,-0.941
+Hungarian Grand Prix,BOT,Kick Sauber,55,HARD,10,85.773,44.2,29.0,1.392
+Hungarian Grand Prix,BOT,Kick Sauber,56,HARD,11,86.768,43.9,29.0,2.387
+Hungarian Grand Prix,BOT,Kick Sauber,57,HARD,12,86.516,44.9,29.1,2.135
+Hungarian Grand Prix,BOT,Kick Sauber,58,HARD,13,85.243,45.8,29.4,0.862
+Hungarian Grand Prix,BOT,Kick Sauber,59,HARD,14,85.074,46.3,29.4,0.693
+Hungarian Grand Prix,BOT,Kick Sauber,60,HARD,15,84.44,46.4,29.6,0.059
+Hungarian Grand Prix,BOT,Kick Sauber,63,HARD,18,85.589,46.7,30.1,1.208
+Hungarian Grand Prix,BOT,Kick Sauber,64,HARD,19,84.466,47.3,30.1,0.085
+Hungarian Grand Prix,BOT,Kick Sauber,65,HARD,20,83.596,47.6,30.1,-0.785
+Hungarian Grand Prix,BOT,Kick Sauber,66,HARD,21,83.458,48.2,30.0,-0.923
+Hungarian Grand Prix,BOT,Kick Sauber,67,HARD,22,83.244,48.2,30.0,-1.137
+Hungarian Grand Prix,BOT,Kick Sauber,68,HARD,23,86.159,48.3,30.1,1.778
+Hungarian Grand Prix,BOT,Kick Sauber,69,HARD,24,87.777,48.1,30.3,3.396
+Hungarian Grand Prix,GAS,Alpine,2,HARD,2,87.321,44.6,29.0,2.94
+Hungarian Grand Prix,GAS,Alpine,3,HARD,3,86.056,44.6,28.9,1.675
+Hungarian Grand Prix,GAS,Alpine,4,HARD,4,86.409,46.8,28.8,2.028
+Hungarian Grand Prix,GAS,Alpine,5,HARD,5,86.594,46.8,28.8,2.213
+Hungarian Grand Prix,GAS,Alpine,6,HARD,6,86.14,46.7,28.9,1.759
+Hungarian Grand Prix,GAS,Alpine,7,HARD,7,85.505,47.4,28.9,1.124
+Hungarian Grand Prix,GAS,Alpine,8,HARD,8,85.89,47.5,28.9,1.509
+Hungarian Grand Prix,GAS,Alpine,9,HARD,9,85.41,46.8,28.8,1.029
+Hungarian Grand Prix,GAS,Alpine,10,HARD,10,85.164,46.5,28.8,0.783
+Hungarian Grand Prix,GAS,Alpine,11,HARD,11,86.461,45.0,28.9,2.08
+Hungarian Grand Prix,GAS,Alpine,12,HARD,12,85.543,43.9,29.0,1.162
+Hungarian Grand Prix,GAS,Alpine,13,HARD,13,85.579,43.4,29.0,1.198
+Hungarian Grand Prix,GAS,Alpine,14,HARD,14,85.681,44.1,28.9,1.3
+Hungarian Grand Prix,GAS,Alpine,15,HARD,15,85.35,44.1,28.8,0.969
+Hungarian Grand Prix,GAS,Alpine,16,HARD,16,85.728,42.7,28.9,1.347
+Hungarian Grand Prix,GAS,Alpine,17,HARD,17,85.703,44.4,28.9,1.322
+Hungarian Grand Prix,GAS,Alpine,18,HARD,18,85.709,45.2,28.9,1.328
+Hungarian Grand Prix,GAS,Alpine,19,HARD,19,85.612,45.1,29.0,1.231
+Hungarian Grand Prix,GAS,Alpine,20,HARD,20,85.468,44.5,29.3,1.087
+Hungarian Grand Prix,GAS,Alpine,21,HARD,21,86.002,44.1,29.3,1.621
+Hungarian Grand Prix,GAS,Alpine,22,HARD,22,85.574,43.6,29.2,1.193
+Hungarian Grand Prix,GAS,Alpine,23,HARD,23,85.692,42.3,29.2,1.311
+Hungarian Grand Prix,GAS,Alpine,24,HARD,24,85.974,42.1,29.1,1.593
+Hungarian Grand Prix,GAS,Alpine,25,HARD,25,85.949,40.9,29.0,1.568
+Hungarian Grand Prix,GAS,Alpine,26,HARD,26,85.873,40.8,28.9,1.492
+Hungarian Grand Prix,GAS,Alpine,27,HARD,27,86.206,40.9,28.8,1.825
+Hungarian Grand Prix,GAS,Alpine,30,MEDIUM,2,83.446,41.0,28.7,-0.935
+Hungarian Grand Prix,GAS,Alpine,31,MEDIUM,3,83.34,40.7,28.6,-1.041
+Hungarian Grand Prix,GAS,Alpine,32,MEDIUM,4,83.484,40.4,28.6,-0.897
+Hungarian Grand Prix,HAM,Mercedes,2,MEDIUM,2,84.832,44.6,29.0,0.451
+Hungarian Grand Prix,HAM,Mercedes,3,MEDIUM,3,84.679,44.6,28.9,0.298
+Hungarian Grand Prix,HAM,Mercedes,4,MEDIUM,4,84.279,46.8,28.8,-0.102
+Hungarian Grand Prix,HAM,Mercedes,5,MEDIUM,5,84.001,46.8,28.8,-0.38
+Hungarian Grand Prix,HAM,Mercedes,6,MEDIUM,6,84.154,46.7,28.9,-0.227
+Hungarian Grand Prix,HAM,Mercedes,7,MEDIUM,7,84.193,47.4,28.9,-0.188
+Hungarian Grand Prix,HAM,Mercedes,8,MEDIUM,8,84.235,47.5,28.9,-0.146
+Hungarian Grand Prix,HAM,Mercedes,9,MEDIUM,9,84.366,46.8,28.8,-0.015
+Hungarian Grand Prix,HAM,Mercedes,10,MEDIUM,10,84.632,46.5,28.8,0.251
+Hungarian Grand Prix,HAM,Mercedes,11,MEDIUM,11,84.379,45.0,28.9,-0.002
+Hungarian Grand Prix,HAM,Mercedes,12,MEDIUM,12,84.388,43.9,29.0,0.007
+Hungarian Grand Prix,HAM,Mercedes,13,MEDIUM,13,84.7,43.4,29.0,0.319
+Hungarian Grand Prix,HAM,Mercedes,14,MEDIUM,14,84.742,44.1,28.9,0.361
+Hungarian Grand Prix,HAM,Mercedes,15,MEDIUM,15,84.562,44.1,28.8,0.181
+Hungarian Grand Prix,HAM,Mercedes,18,HARD,2,83.35,45.2,28.9,-1.031
+Hungarian Grand Prix,HAM,Mercedes,19,HARD,3,83.201,45.1,29.0,-1.18
+Hungarian Grand Prix,HAM,Mercedes,20,HARD,4,83.332,44.5,29.3,-1.049
+Hungarian Grand Prix,HAM,Mercedes,21,HARD,5,83.47,44.1,29.3,-0.911
+Hungarian Grand Prix,HAM,Mercedes,22,HARD,6,83.18,43.6,29.2,-1.201
+Hungarian Grand Prix,HAM,Mercedes,23,HARD,7,83.622,42.3,29.2,-0.759
+Hungarian Grand Prix,HAM,Mercedes,24,HARD,8,83.698,42.1,29.1,-0.683
+Hungarian Grand Prix,HAM,Mercedes,25,HARD,9,83.145,40.9,29.0,-1.236
+Hungarian Grand Prix,HAM,Mercedes,26,HARD,10,83.334,40.8,28.9,-1.047
+Hungarian Grand Prix,HAM,Mercedes,27,HARD,11,83.481,40.9,28.8,-0.9
+Hungarian Grand Prix,HAM,Mercedes,28,HARD,12,83.306,40.9,28.7,-1.075
+Hungarian Grand Prix,HAM,Mercedes,29,HARD,13,83.342,41.0,28.6,-1.039
+Hungarian Grand Prix,HAM,Mercedes,30,HARD,14,83.485,41.0,28.7,-0.896
+Hungarian Grand Prix,HAM,Mercedes,31,HARD,15,83.585,40.7,28.6,-0.796
+Hungarian Grand Prix,HAM,Mercedes,32,HARD,16,83.532,40.4,28.6,-0.849
+Hungarian Grand Prix,HAM,Mercedes,33,HARD,17,84.117,40.9,28.7,-0.264
+Hungarian Grand Prix,HAM,Mercedes,34,HARD,18,84.355,40.9,28.8,-0.026
+Hungarian Grand Prix,HAM,Mercedes,35,HARD,19,85.12,41.6,28.9,0.739
+Hungarian Grand Prix,HAM,Mercedes,36,HARD,20,84.527,43.8,29.3,0.146
+Hungarian Grand Prix,HAM,Mercedes,37,HARD,21,84.655,44.5,29.3,0.274
+Hungarian Grand Prix,HAM,Mercedes,38,HARD,22,85.372,44.8,29.4,0.991
+Hungarian Grand Prix,HAM,Mercedes,39,HARD,23,84.801,45.6,29.4,0.42
+Hungarian Grand Prix,HAM,Mercedes,42,HARD,2,82.518,46.2,29.7,-1.863
+Hungarian Grand Prix,HAM,Mercedes,43,HARD,3,83.074,46.6,29.8,-1.307
+Hungarian Grand Prix,HAM,Mercedes,44,HARD,4,83.133,46.7,29.8,-1.248
+Hungarian Grand Prix,HAM,Mercedes,45,HARD,5,82.969,46.6,29.7,-1.412
+Hungarian Grand Prix,HAM,Mercedes,46,HARD,6,82.937,47.0,29.6,-1.444
+Hungarian Grand Prix,HAM,Mercedes,47,HARD,7,83.097,47.1,29.6,-1.284
+Hungarian Grand Prix,HAM,Mercedes,48,HARD,8,83.09,46.1,29.7,-1.291
+Hungarian Grand Prix,HAM,Mercedes,49,HARD,9,82.906,45.1,29.5,-1.475
+Hungarian Grand Prix,HAM,Mercedes,50,HARD,10,82.67,46.1,29.3,-1.711
+Hungarian Grand Prix,HAM,Mercedes,51,HARD,11,82.991,46.4,29.2,-1.39
+Hungarian Grand Prix,HAM,Mercedes,52,HARD,12,83.021,44.9,29.2,-1.36
+Hungarian Grand Prix,HAM,Mercedes,53,HARD,13,82.58,44.9,29.1,-1.801
+Hungarian Grand Prix,HAM,Mercedes,54,HARD,14,82.153,45.2,29.1,-2.228
+Hungarian Grand Prix,HAM,Mercedes,55,HARD,15,82.587,44.2,29.0,-1.794
+Hungarian Grand Prix,HAM,Mercedes,56,HARD,16,83.011,43.9,29.0,-1.37
+Hungarian Grand Prix,HAM,Mercedes,57,HARD,17,82.885,44.9,29.1,-1.496
+Hungarian Grand Prix,HAM,Mercedes,58,HARD,18,82.236,45.8,29.4,-2.145
+Hungarian Grand Prix,HAM,Mercedes,59,HARD,19,82.364,46.3,29.4,-2.017
+Hungarian Grand Prix,HAM,Mercedes,60,HARD,20,82.841,46.4,29.6,-1.54
+Hungarian Grand Prix,HAM,Mercedes,61,HARD,21,83.18,46.5,29.8,-1.201
+Hungarian Grand Prix,HAM,Mercedes,62,HARD,22,83.263,46.9,29.8,-1.118
+Hungarian Grand Prix,HAM,Mercedes,64,HARD,24,83.1,47.3,30.1,-1.281
+Hungarian Grand Prix,HAM,Mercedes,65,HARD,25,83.508,47.6,30.1,-0.873
+Hungarian Grand Prix,HAM,Mercedes,66,HARD,26,82.522,48.2,30.0,-1.859
+Hungarian Grand Prix,HAM,Mercedes,67,HARD,27,82.839,48.2,30.0,-1.542
+Hungarian Grand Prix,HAM,Mercedes,68,HARD,28,82.861,48.3,30.1,-1.52
+Hungarian Grand Prix,HAM,Mercedes,69,HARD,29,83.094,48.1,30.3,-1.287
+Hungarian Grand Prix,HAM,Mercedes,70,HARD,30,82.955,48.1,30.3,-1.426
+Hungarian Grand Prix,HUL,Haas F1 Team,4,HARD,2,83.509,46.8,28.8,-0.872
+Hungarian Grand Prix,HUL,Haas F1 Team,5,HARD,3,84.206,46.8,28.8,-0.175
+Hungarian Grand Prix,HUL,Haas F1 Team,6,HARD,4,84.687,46.7,28.9,0.306
+Hungarian Grand Prix,HUL,Haas F1 Team,7,HARD,5,85.002,47.4,28.9,0.621
+Hungarian Grand Prix,HUL,Haas F1 Team,8,HARD,6,84.829,47.5,28.9,0.448
+Hungarian Grand Prix,HUL,Haas F1 Team,9,HARD,7,85.234,46.8,28.8,0.853
+Hungarian Grand Prix,HUL,Haas F1 Team,10,HARD,8,84.978,46.5,28.8,0.597
+Hungarian Grand Prix,HUL,Haas F1 Team,11,HARD,9,84.786,45.0,28.9,0.405
+Hungarian Grand Prix,HUL,Haas F1 Team,12,HARD,10,85.058,43.9,29.0,0.677
+Hungarian Grand Prix,HUL,Haas F1 Team,13,HARD,11,85.285,43.4,29.0,0.904
+Hungarian Grand Prix,HUL,Haas F1 Team,14,HARD,12,85.135,44.1,28.9,0.754
+Hungarian Grand Prix,HUL,Haas F1 Team,15,HARD,13,85.081,44.1,28.8,0.7
+Hungarian Grand Prix,HUL,Haas F1 Team,16,HARD,14,85.889,42.7,28.9,1.508
+Hungarian Grand Prix,HUL,Haas F1 Team,17,HARD,15,85.969,44.4,28.9,1.588
+Hungarian Grand Prix,HUL,Haas F1 Team,18,HARD,16,86.286,45.2,28.9,1.905
+Hungarian Grand Prix,HUL,Haas F1 Team,19,HARD,17,85.533,45.1,29.0,1.152
+Hungarian Grand Prix,HUL,Haas F1 Team,20,HARD,18,85.279,44.5,29.3,0.898
+Hungarian Grand Prix,HUL,Haas F1 Team,21,HARD,19,85.309,44.1,29.3,0.928
+Hungarian Grand Prix,HUL,Haas F1 Team,22,HARD,20,85.417,43.6,29.2,1.036
+Hungarian Grand Prix,HUL,Haas F1 Team,23,HARD,21,85.693,42.3,29.2,1.312
+Hungarian Grand Prix,HUL,Haas F1 Team,24,HARD,22,85.819,42.1,29.1,1.438
+Hungarian Grand Prix,HUL,Haas F1 Team,25,HARD,23,85.639,40.9,29.0,1.258
+Hungarian Grand Prix,HUL,Haas F1 Team,26,HARD,24,85.994,40.8,28.9,1.613
+Hungarian Grand Prix,HUL,Haas F1 Team,27,HARD,25,87.222,40.9,28.8,2.841
+Hungarian Grand Prix,HUL,Haas F1 Team,28,HARD,26,87.011,40.9,28.7,2.63
+Hungarian Grand Prix,HUL,Haas F1 Team,31,HARD,2,83.925,40.7,28.6,-0.456
+Hungarian Grand Prix,HUL,Haas F1 Team,32,HARD,3,83.765,40.4,28.6,-0.616
+Hungarian Grand Prix,HUL,Haas F1 Team,33,HARD,4,84.096,40.9,28.7,-0.285
+Hungarian Grand Prix,HUL,Haas F1 Team,34,HARD,5,86.129,40.9,28.8,1.748
+Hungarian Grand Prix,HUL,Haas F1 Team,35,HARD,6,83.794,41.6,28.9,-0.587
+Hungarian Grand Prix,HUL,Haas F1 Team,36,HARD,7,84.046,43.8,29.3,-0.335
+Hungarian Grand Prix,HUL,Haas F1 Team,37,HARD,8,84.02,44.5,29.3,-0.361
+Hungarian Grand Prix,HUL,Haas F1 Team,38,HARD,9,84.033,44.8,29.4,-0.348
+Hungarian Grand Prix,HUL,Haas F1 Team,39,HARD,10,84.212,45.6,29.4,-0.169
+Hungarian Grand Prix,HUL,Haas F1 Team,40,HARD,11,84.307,46.3,29.5,-0.074
+Hungarian Grand Prix,HUL,Haas F1 Team,41,HARD,12,84.178,46.1,29.6,-0.203
+Hungarian Grand Prix,HUL,Haas F1 Team,42,HARD,13,84.037,46.2,29.7,-0.344
+Hungarian Grand Prix,HUL,Haas F1 Team,43,HARD,14,84.366,46.6,29.8,-0.015
+Hungarian Grand Prix,HUL,Haas F1 Team,44,HARD,15,84.676,46.7,29.8,0.295
+Hungarian Grand Prix,HUL,Haas F1 Team,45,HARD,16,86.055,46.6,29.7,1.674
+Hungarian Grand Prix,HUL,Haas F1 Team,46,HARD,17,83.614,47.0,29.6,-0.767
+Hungarian Grand Prix,HUL,Haas F1 Team,47,HARD,18,84.394,47.1,29.6,0.013
+Hungarian Grand Prix,HUL,Haas F1 Team,48,HARD,19,85.42,46.1,29.7,1.039
+Hungarian Grand Prix,HUL,Haas F1 Team,49,HARD,20,84.112,45.1,29.5,-0.269
+Hungarian Grand Prix,HUL,Haas F1 Team,50,HARD,21,83.851,46.1,29.3,-0.53
+Hungarian Grand Prix,HUL,Haas F1 Team,51,HARD,22,84.03,46.4,29.2,-0.351
+Hungarian Grand Prix,HUL,Haas F1 Team,52,HARD,23,83.878,44.9,29.2,-0.503
+Hungarian Grand Prix,HUL,Haas F1 Team,53,HARD,24,83.559,44.9,29.1,-0.822
+Hungarian Grand Prix,HUL,Haas F1 Team,54,HARD,25,83.461,45.2,29.1,-0.92
+Hungarian Grand Prix,HUL,Haas F1 Team,55,HARD,26,83.597,44.2,29.0,-0.784
+Hungarian Grand Prix,HUL,Haas F1 Team,56,HARD,27,83.741,43.9,29.0,-0.64
+Hungarian Grand Prix,HUL,Haas F1 Team,57,HARD,28,83.971,44.9,29.1,-0.41
+Hungarian Grand Prix,HUL,Haas F1 Team,58,HARD,29,85.961,45.8,29.4,1.58
+Hungarian Grand Prix,HUL,Haas F1 Team,59,HARD,30,86.496,46.3,29.4,2.115
+Hungarian Grand Prix,HUL,Haas F1 Team,60,HARD,31,85.022,46.4,29.6,0.641
+Hungarian Grand Prix,HUL,Haas F1 Team,61,HARD,32,84.102,46.5,29.8,-0.279
+Hungarian Grand Prix,HUL,Haas F1 Team,63,HARD,34,85.49,46.7,30.1,1.109
+Hungarian Grand Prix,HUL,Haas F1 Team,64,HARD,35,85.253,47.3,30.1,0.872
+Hungarian Grand Prix,HUL,Haas F1 Team,65,HARD,36,88.97,47.6,30.1,4.589
+Hungarian Grand Prix,HUL,Haas F1 Team,66,HARD,37,88.909,48.2,30.0,4.528
+Hungarian Grand Prix,HUL,Haas F1 Team,67,HARD,38,85.645,48.2,30.0,1.264
+Hungarian Grand Prix,HUL,Haas F1 Team,68,HARD,39,84.97,48.3,30.1,0.589
+Hungarian Grand Prix,HUL,Haas F1 Team,69,HARD,40,85.294,48.1,30.3,0.913
+Hungarian Grand Prix,LEC,Ferrari,2,MEDIUM,2,85.076,44.6,29.0,0.695
+Hungarian Grand Prix,LEC,Ferrari,3,MEDIUM,3,84.647,44.6,28.9,0.266
+Hungarian Grand Prix,LEC,Ferrari,4,MEDIUM,4,84.546,46.8,28.8,0.165
+Hungarian Grand Prix,LEC,Ferrari,5,MEDIUM,5,84.112,46.8,28.8,-0.269
+Hungarian Grand Prix,LEC,Ferrari,6,MEDIUM,6,84.119,46.7,28.9,-0.262
+Hungarian Grand Prix,LEC,Ferrari,7,MEDIUM,7,84.025,47.4,28.9,-0.356
+Hungarian Grand Prix,LEC,Ferrari,8,MEDIUM,8,84.381,47.5,28.9,0.0
+Hungarian Grand Prix,LEC,Ferrari,9,MEDIUM,9,84.308,46.8,28.8,-0.073
+Hungarian Grand Prix,LEC,Ferrari,10,MEDIUM,10,84.604,46.5,28.8,0.223
+Hungarian Grand Prix,LEC,Ferrari,11,MEDIUM,11,84.632,45.0,28.9,0.251
+Hungarian Grand Prix,LEC,Ferrari,12,MEDIUM,12,84.411,43.9,29.0,0.03
+Hungarian Grand Prix,LEC,Ferrari,13,MEDIUM,13,84.642,43.4,29.0,0.261
+Hungarian Grand Prix,LEC,Ferrari,14,MEDIUM,14,84.835,44.1,28.9,0.454
+Hungarian Grand Prix,LEC,Ferrari,15,MEDIUM,15,84.846,44.1,28.8,0.465
+Hungarian Grand Prix,LEC,Ferrari,16,MEDIUM,16,84.894,42.7,28.9,0.513
+Hungarian Grand Prix,LEC,Ferrari,17,MEDIUM,17,84.853,44.4,28.9,0.472
+Hungarian Grand Prix,LEC,Ferrari,18,MEDIUM,18,84.707,45.2,28.9,0.326
+Hungarian Grand Prix,LEC,Ferrari,19,MEDIUM,19,84.625,45.1,29.0,0.244
+Hungarian Grand Prix,LEC,Ferrari,20,MEDIUM,20,84.513,44.5,29.3,0.132
+Hungarian Grand Prix,LEC,Ferrari,21,MEDIUM,21,84.531,44.1,29.3,0.15
+Hungarian Grand Prix,LEC,Ferrari,22,MEDIUM,22,84.471,43.6,29.2,0.09
+Hungarian Grand Prix,LEC,Ferrari,25,HARD,2,83.071,40.9,29.0,-1.31
+Hungarian Grand Prix,LEC,Ferrari,26,HARD,3,83.296,40.8,28.9,-1.085
+Hungarian Grand Prix,LEC,Ferrari,27,HARD,4,82.892,40.9,28.8,-1.489
+Hungarian Grand Prix,LEC,Ferrari,28,HARD,5,82.359,40.9,28.7,-2.022
+Hungarian Grand Prix,LEC,Ferrari,29,HARD,6,82.182,41.0,28.6,-2.199
+Hungarian Grand Prix,LEC,Ferrari,30,HARD,7,82.7,41.0,28.7,-1.681
+Hungarian Grand Prix,LEC,Ferrari,31,HARD,8,82.776,40.7,28.6,-1.605
+Hungarian Grand Prix,LEC,Ferrari,32,HARD,9,82.795,40.4,28.6,-1.586
+Hungarian Grand Prix,LEC,Ferrari,33,HARD,10,83.066,40.9,28.7,-1.315
+Hungarian Grand Prix,LEC,Ferrari,34,HARD,11,83.207,40.9,28.8,-1.174
+Hungarian Grand Prix,LEC,Ferrari,35,HARD,12,83.845,41.6,28.9,-0.536
+Hungarian Grand Prix,LEC,Ferrari,36,HARD,13,84.123,43.8,29.3,-0.258
+Hungarian Grand Prix,LEC,Ferrari,37,HARD,14,84.077,44.5,29.3,-0.304
+Hungarian Grand Prix,LEC,Ferrari,38,HARD,15,84.912,44.8,29.4,0.531
+Hungarian Grand Prix,LEC,Ferrari,39,HARD,16,84.452,45.6,29.4,0.071
+Hungarian Grand Prix,LEC,Ferrari,42,MEDIUM,2,82.762,46.2,29.7,-1.619
+Hungarian Grand Prix,LEC,Ferrari,43,MEDIUM,3,82.967,46.6,29.8,-1.414
+Hungarian Grand Prix,LEC,Ferrari,44,MEDIUM,4,83.186,46.7,29.8,-1.195
+Hungarian Grand Prix,LEC,Ferrari,45,MEDIUM,5,83.042,46.6,29.7,-1.339
+Hungarian Grand Prix,LEC,Ferrari,46,MEDIUM,6,82.923,47.0,29.6,-1.458
+Hungarian Grand Prix,LEC,Ferrari,47,MEDIUM,7,83.379,47.1,29.6,-1.002
+Hungarian Grand Prix,LEC,Ferrari,48,MEDIUM,8,83.051,46.1,29.7,-1.33
+Hungarian Grand Prix,LEC,Ferrari,49,MEDIUM,9,82.674,45.1,29.5,-1.707
+Hungarian Grand Prix,LEC,Ferrari,50,MEDIUM,10,82.726,46.1,29.3,-1.655
+Hungarian Grand Prix,LEC,Ferrari,51,MEDIUM,11,82.91,46.4,29.2,-1.471
+Hungarian Grand Prix,LEC,Ferrari,52,MEDIUM,12,82.834,44.9,29.2,-1.547
+Hungarian Grand Prix,LEC,Ferrari,53,MEDIUM,13,82.826,44.9,29.1,-1.555
+Hungarian Grand Prix,LEC,Ferrari,54,MEDIUM,14,82.299,45.2,29.1,-2.082
+Hungarian Grand Prix,LEC,Ferrari,55,MEDIUM,15,82.964,44.2,29.0,-1.417
+Hungarian Grand Prix,LEC,Ferrari,56,MEDIUM,16,83.019,43.9,29.0,-1.362
+Hungarian Grand Prix,LEC,Ferrari,57,MEDIUM,17,84.626,44.9,29.1,0.245
+Hungarian Grand Prix,LEC,Ferrari,58,MEDIUM,18,83.592,45.8,29.4,-0.789
+Hungarian Grand Prix,LEC,Ferrari,59,MEDIUM,19,82.569,46.3,29.4,-1.812
+Hungarian Grand Prix,LEC,Ferrari,60,MEDIUM,20,82.58,46.4,29.6,-1.801
+Hungarian Grand Prix,LEC,Ferrari,61,MEDIUM,21,82.894,46.5,29.8,-1.487
+Hungarian Grand Prix,LEC,Ferrari,62,MEDIUM,22,83.122,46.9,29.8,-1.259
+Hungarian Grand Prix,LEC,Ferrari,64,MEDIUM,24,83.391,47.3,30.1,-0.99
+Hungarian Grand Prix,LEC,Ferrari,65,MEDIUM,25,83.063,47.6,30.1,-1.318
+Hungarian Grand Prix,LEC,Ferrari,66,MEDIUM,26,83.387,48.2,30.0,-0.994
+Hungarian Grand Prix,LEC,Ferrari,67,MEDIUM,27,83.03,48.2,30.0,-1.351
+Hungarian Grand Prix,LEC,Ferrari,68,MEDIUM,28,82.87,48.3,30.1,-1.511
+Hungarian Grand Prix,LEC,Ferrari,69,MEDIUM,29,83.118,48.1,30.3,-1.263
+Hungarian Grand Prix,LEC,Ferrari,70,MEDIUM,30,83.109,48.1,30.3,-1.272
+Hungarian Grand Prix,MAG,Haas F1 Team,2,SOFT,2,86.68,44.6,29.0,2.299
+Hungarian Grand Prix,MAG,Haas F1 Team,3,SOFT,3,86.6,44.6,28.9,2.219
+Hungarian Grand Prix,MAG,Haas F1 Team,4,SOFT,4,85.911,46.8,28.8,1.53
+Hungarian Grand Prix,MAG,Haas F1 Team,5,SOFT,5,86.149,46.8,28.8,1.768
+Hungarian Grand Prix,MAG,Haas F1 Team,8,HARD,2,84.576,47.5,28.9,0.195
+Hungarian Grand Prix,MAG,Haas F1 Team,9,HARD,3,84.852,46.8,28.8,0.471
+Hungarian Grand Prix,MAG,Haas F1 Team,10,HARD,4,85.029,46.5,28.8,0.648
+Hungarian Grand Prix,MAG,Haas F1 Team,11,HARD,5,84.836,45.0,28.9,0.455
+Hungarian Grand Prix,MAG,Haas F1 Team,12,HARD,6,84.658,43.9,29.0,0.277
+Hungarian Grand Prix,MAG,Haas F1 Team,13,HARD,7,85.539,43.4,29.0,1.158
+Hungarian Grand Prix,MAG,Haas F1 Team,14,HARD,8,85.287,44.1,28.9,0.906
+Hungarian Grand Prix,MAG,Haas F1 Team,15,HARD,9,85.336,44.1,28.8,0.955
+Hungarian Grand Prix,MAG,Haas F1 Team,16,HARD,10,86.369,42.7,28.9,1.988
+Hungarian Grand Prix,MAG,Haas F1 Team,17,HARD,11,85.787,44.4,28.9,1.406
+Hungarian Grand Prix,MAG,Haas F1 Team,18,HARD,12,85.552,45.2,28.9,1.171
+Hungarian Grand Prix,MAG,Haas F1 Team,19,HARD,13,85.677,45.1,29.0,1.296
+Hungarian Grand Prix,MAG,Haas F1 Team,20,HARD,14,85.524,44.5,29.3,1.143
+Hungarian Grand Prix,MAG,Haas F1 Team,21,HARD,15,85.617,44.1,29.3,1.236
+Hungarian Grand Prix,MAG,Haas F1 Team,22,HARD,16,85.347,43.6,29.2,0.966
+Hungarian Grand Prix,MAG,Haas F1 Team,23,HARD,17,85.654,42.3,29.2,1.273
+Hungarian Grand Prix,MAG,Haas F1 Team,24,HARD,18,85.54,42.1,29.1,1.159
+Hungarian Grand Prix,MAG,Haas F1 Team,25,HARD,19,85.413,40.9,29.0,1.032
+Hungarian Grand Prix,MAG,Haas F1 Team,26,HARD,20,85.776,40.8,28.9,1.395
+Hungarian Grand Prix,MAG,Haas F1 Team,27,HARD,21,85.721,40.9,28.8,1.34
+Hungarian Grand Prix,MAG,Haas F1 Team,28,HARD,22,86.022,40.9,28.7,1.641
+Hungarian Grand Prix,MAG,Haas F1 Team,29,HARD,23,85.615,41.0,28.6,1.234
+Hungarian Grand Prix,MAG,Haas F1 Team,30,HARD,24,85.859,41.0,28.7,1.478
+Hungarian Grand Prix,MAG,Haas F1 Team,31,HARD,25,86.219,40.7,28.6,1.838
+Hungarian Grand Prix,MAG,Haas F1 Team,32,HARD,26,85.57,40.4,28.6,1.189
+Hungarian Grand Prix,MAG,Haas F1 Team,33,HARD,27,85.419,40.9,28.7,1.038
+Hungarian Grand Prix,MAG,Haas F1 Team,36,HARD,2,84.037,43.8,29.3,-0.344
+Hungarian Grand Prix,MAG,Haas F1 Team,37,HARD,3,84.116,44.5,29.3,-0.265
+Hungarian Grand Prix,MAG,Haas F1 Team,38,HARD,4,84.186,44.8,29.4,-0.195
+Hungarian Grand Prix,MAG,Haas F1 Team,39,HARD,5,84.179,45.6,29.4,-0.202
+Hungarian Grand Prix,MAG,Haas F1 Team,40,HARD,6,84.131,46.3,29.5,-0.25
+Hungarian Grand Prix,MAG,Haas F1 Team,41,HARD,7,84.129,46.1,29.6,-0.252
+Hungarian Grand Prix,MAG,Haas F1 Team,42,HARD,8,83.93,46.2,29.7,-0.451
+Hungarian Grand Prix,MAG,Haas F1 Team,43,HARD,9,84.561,46.6,29.8,0.18
+Hungarian Grand Prix,MAG,Haas F1 Team,44,HARD,10,84.42,46.7,29.8,0.039
+Hungarian Grand Prix,MAG,Haas F1 Team,45,HARD,11,84.013,46.6,29.7,-0.368
+Hungarian Grand Prix,MAG,Haas F1 Team,46,HARD,12,83.991,47.0,29.6,-0.39
+Hungarian Grand Prix,MAG,Haas F1 Team,47,HARD,13,83.844,47.1,29.6,-0.537
+Hungarian Grand Prix,MAG,Haas F1 Team,48,HARD,14,83.791,46.1,29.7,-0.59
+Hungarian Grand Prix,MAG,Haas F1 Team,49,HARD,15,83.641,45.1,29.5,-0.74
+Hungarian Grand Prix,MAG,Haas F1 Team,50,HARD,16,83.553,46.1,29.3,-0.828
+Hungarian Grand Prix,MAG,Haas F1 Team,51,HARD,17,83.729,46.4,29.2,-0.652
+Hungarian Grand Prix,MAG,Haas F1 Team,52,HARD,18,83.753,44.9,29.2,-0.628
+Hungarian Grand Prix,MAG,Haas F1 Team,53,HARD,19,83.89,44.9,29.1,-0.491
+Hungarian Grand Prix,MAG,Haas F1 Team,54,HARD,20,84.029,45.2,29.1,-0.352
+Hungarian Grand Prix,MAG,Haas F1 Team,55,HARD,21,85.576,44.2,29.0,1.195
+Hungarian Grand Prix,MAG,Haas F1 Team,56,HARD,22,85.837,43.9,29.0,1.456
+Hungarian Grand Prix,MAG,Haas F1 Team,57,HARD,23,84.31,44.9,29.1,-0.071
+Hungarian Grand Prix,MAG,Haas F1 Team,58,HARD,24,84.356,45.8,29.4,-0.025
+Hungarian Grand Prix,MAG,Haas F1 Team,59,HARD,25,84.646,46.3,29.4,0.265
+Hungarian Grand Prix,MAG,Haas F1 Team,60,HARD,26,87.075,46.4,29.6,2.694
+Hungarian Grand Prix,MAG,Haas F1 Team,61,HARD,27,86.232,46.5,29.8,1.851
+Hungarian Grand Prix,MAG,Haas F1 Team,63,HARD,29,86.209,46.7,30.1,1.828
+Hungarian Grand Prix,MAG,Haas F1 Team,64,HARD,30,85.576,47.3,30.1,1.195
+Hungarian Grand Prix,MAG,Haas F1 Team,65,HARD,31,85.18,47.6,30.1,0.799
+Hungarian Grand Prix,MAG,Haas F1 Team,66,HARD,32,84.91,48.2,30.0,0.529
+Hungarian Grand Prix,MAG,Haas F1 Team,67,HARD,33,84.964,48.2,30.0,0.583
+Hungarian Grand Prix,MAG,Haas F1 Team,68,HARD,34,85.305,48.3,30.1,0.924
+Hungarian Grand Prix,MAG,Haas F1 Team,69,HARD,35,90.424,48.1,30.3,6.043
+Hungarian Grand Prix,NOR,McLaren,2,MEDIUM,2,84.24,44.6,29.0,-0.141
+Hungarian Grand Prix,NOR,McLaren,3,MEDIUM,3,84.393,44.6,28.9,0.012
+Hungarian Grand Prix,NOR,McLaren,4,MEDIUM,4,83.627,46.8,28.8,-0.754
+Hungarian Grand Prix,NOR,McLaren,5,MEDIUM,5,83.804,46.8,28.8,-0.577
+Hungarian Grand Prix,NOR,McLaren,6,MEDIUM,6,84.045,46.7,28.9,-0.336
+Hungarian Grand Prix,NOR,McLaren,7,MEDIUM,7,84.085,47.4,28.9,-0.296
+Hungarian Grand Prix,NOR,McLaren,8,MEDIUM,8,84.027,47.5,28.9,-0.354
+Hungarian Grand Prix,NOR,McLaren,9,MEDIUM,9,84.225,46.8,28.8,-0.156
+Hungarian Grand Prix,NOR,McLaren,10,MEDIUM,10,84.508,46.5,28.8,0.127
+Hungarian Grand Prix,NOR,McLaren,11,MEDIUM,11,84.245,45.0,28.9,-0.136
+Hungarian Grand Prix,NOR,McLaren,12,MEDIUM,12,84.042,43.9,29.0,-0.339
+Hungarian Grand Prix,NOR,McLaren,13,MEDIUM,13,84.343,43.4,29.0,-0.038
+Hungarian Grand Prix,NOR,McLaren,14,MEDIUM,14,84.367,44.1,28.9,-0.014
+Hungarian Grand Prix,NOR,McLaren,15,MEDIUM,15,84.334,44.1,28.8,-0.047
+Hungarian Grand Prix,NOR,McLaren,16,MEDIUM,16,84.296,42.7,28.9,-0.085
+Hungarian Grand Prix,NOR,McLaren,19,HARD,3,83.779,45.1,29.0,-0.602
+Hungarian Grand Prix,NOR,McLaren,20,HARD,4,83.455,44.5,29.3,-0.926
+Hungarian Grand Prix,NOR,McLaren,21,HARD,5,83.663,44.1,29.3,-0.718
+Hungarian Grand Prix,NOR,McLaren,22,HARD,6,83.514,43.6,29.2,-0.867
+Hungarian Grand Prix,NOR,McLaren,23,HARD,7,83.419,42.3,29.2,-0.962
+Hungarian Grand Prix,NOR,McLaren,24,HARD,8,83.354,42.1,29.1,-1.027
+Hungarian Grand Prix,NOR,McLaren,25,HARD,9,83.064,40.9,29.0,-1.317
+Hungarian Grand Prix,NOR,McLaren,26,HARD,10,83.013,40.8,28.9,-1.368
+Hungarian Grand Prix,NOR,McLaren,27,HARD,11,82.872,40.9,28.8,-1.509
+Hungarian Grand Prix,NOR,McLaren,28,HARD,12,82.861,40.9,28.7,-1.52
+Hungarian Grand Prix,NOR,McLaren,29,HARD,13,82.82,41.0,28.6,-1.561
+Hungarian Grand Prix,NOR,McLaren,30,HARD,14,83.323,41.0,28.7,-1.058
+Hungarian Grand Prix,NOR,McLaren,31,HARD,15,83.247,40.7,28.6,-1.134
+Hungarian Grand Prix,NOR,McLaren,32,HARD,16,83.456,40.4,28.6,-0.925
+Hungarian Grand Prix,NOR,McLaren,33,HARD,17,83.992,40.9,28.7,-0.389
+Hungarian Grand Prix,NOR,McLaren,34,HARD,18,84.154,40.9,28.8,-0.227
+Hungarian Grand Prix,NOR,McLaren,35,HARD,19,84.2,41.6,28.9,-0.181
+Hungarian Grand Prix,NOR,McLaren,36,HARD,20,84.096,43.8,29.3,-0.285
+Hungarian Grand Prix,NOR,McLaren,37,HARD,21,84.254,44.5,29.3,-0.127
+Hungarian Grand Prix,NOR,McLaren,38,HARD,22,84.154,44.8,29.4,-0.227
+Hungarian Grand Prix,NOR,McLaren,39,HARD,23,84.186,45.6,29.4,-0.195
+Hungarian Grand Prix,NOR,McLaren,40,HARD,24,84.08,46.3,29.5,-0.301
+Hungarian Grand Prix,NOR,McLaren,41,HARD,25,84.189,46.1,29.6,-0.192
+Hungarian Grand Prix,NOR,McLaren,42,HARD,26,84.001,46.2,29.7,-0.38
+Hungarian Grand Prix,NOR,McLaren,43,HARD,27,84.063,46.6,29.8,-0.318
+Hungarian Grand Prix,NOR,McLaren,44,HARD,28,84.43,46.7,29.8,0.049
+Hungarian Grand Prix,NOR,McLaren,47,MEDIUM,3,83.29,47.1,29.6,-1.091
+Hungarian Grand Prix,NOR,McLaren,48,MEDIUM,4,81.954,46.1,29.7,-2.427
+Hungarian Grand Prix,NOR,McLaren,49,MEDIUM,5,82.109,45.1,29.5,-2.272
+Hungarian Grand Prix,NOR,McLaren,50,MEDIUM,6,81.712,46.1,29.3,-2.669
+Hungarian Grand Prix,NOR,McLaren,51,MEDIUM,7,81.976,46.4,29.2,-2.405
+Hungarian Grand Prix,NOR,McLaren,52,MEDIUM,8,82.429,44.9,29.2,-1.952
+Hungarian Grand Prix,NOR,McLaren,53,MEDIUM,9,81.89,44.9,29.1,-2.491
+Hungarian Grand Prix,NOR,McLaren,54,MEDIUM,10,81.819,45.2,29.1,-2.562
+Hungarian Grand Prix,NOR,McLaren,55,MEDIUM,11,82.171,44.2,29.0,-2.21
+Hungarian Grand Prix,NOR,McLaren,56,MEDIUM,12,82.171,43.9,29.0,-2.21
+Hungarian Grand Prix,NOR,McLaren,57,MEDIUM,13,82.222,44.9,29.1,-2.159
+Hungarian Grand Prix,NOR,McLaren,58,MEDIUM,14,81.931,45.8,29.4,-2.45
+Hungarian Grand Prix,NOR,McLaren,59,MEDIUM,15,82.219,46.3,29.4,-2.162
+Hungarian Grand Prix,NOR,McLaren,60,MEDIUM,16,81.798,46.4,29.6,-2.583
+Hungarian Grand Prix,NOR,McLaren,61,MEDIUM,17,81.886,46.5,29.8,-2.495
+Hungarian Grand Prix,NOR,McLaren,62,MEDIUM,18,81.883,46.9,29.8,-2.498
+Hungarian Grand Prix,NOR,McLaren,64,MEDIUM,20,82.469,47.3,30.1,-1.912
+Hungarian Grand Prix,NOR,McLaren,65,MEDIUM,21,82.481,47.6,30.1,-1.9
+Hungarian Grand Prix,NOR,McLaren,66,MEDIUM,22,82.62,48.2,30.0,-1.761
+Hungarian Grand Prix,NOR,McLaren,67,MEDIUM,23,85.666,48.2,30.0,1.285
+Hungarian Grand Prix,NOR,McLaren,68,MEDIUM,24,86.787,48.3,30.1,2.406
+Hungarian Grand Prix,NOR,McLaren,69,MEDIUM,25,82.862,48.1,30.3,-1.519
+Hungarian Grand Prix,NOR,McLaren,70,MEDIUM,26,84.003,48.1,30.3,-0.378
+Hungarian Grand Prix,OCO,Alpine,2,MEDIUM,2,86.711,44.6,29.0,2.33
+Hungarian Grand Prix,OCO,Alpine,3,MEDIUM,3,86.303,44.6,28.9,1.922
+Hungarian Grand Prix,OCO,Alpine,4,MEDIUM,4,86.415,46.8,28.8,2.034
+Hungarian Grand Prix,OCO,Alpine,5,MEDIUM,5,86.158,46.8,28.8,1.777
+Hungarian Grand Prix,OCO,Alpine,8,HARD,2,84.287,47.5,28.9,-0.094
+Hungarian Grand Prix,OCO,Alpine,9,HARD,3,84.609,46.8,28.8,0.228
+Hungarian Grand Prix,OCO,Alpine,10,HARD,4,85.061,46.5,28.8,0.68
+Hungarian Grand Prix,OCO,Alpine,11,HARD,5,84.861,45.0,28.9,0.48
+Hungarian Grand Prix,OCO,Alpine,12,HARD,6,85.038,43.9,29.0,0.657
+Hungarian Grand Prix,OCO,Alpine,13,HARD,7,85.302,43.4,29.0,0.921
+Hungarian Grand Prix,OCO,Alpine,14,HARD,8,85.245,44.1,28.9,0.864
+Hungarian Grand Prix,OCO,Alpine,15,HARD,9,85.741,44.1,28.8,1.36
+Hungarian Grand Prix,OCO,Alpine,16,HARD,10,85.78,42.7,28.9,1.399
+Hungarian Grand Prix,OCO,Alpine,17,HARD,11,85.631,44.4,28.9,1.25
+Hungarian Grand Prix,OCO,Alpine,18,HARD,12,86.071,45.2,28.9,1.69
+Hungarian Grand Prix,OCO,Alpine,19,HARD,13,86.82,45.1,29.0,2.439
+Hungarian Grand Prix,OCO,Alpine,20,HARD,14,85.239,44.5,29.3,0.858
+Hungarian Grand Prix,OCO,Alpine,21,HARD,15,85.664,44.1,29.3,1.283
+Hungarian Grand Prix,OCO,Alpine,22,HARD,16,85.475,43.6,29.2,1.094
+Hungarian Grand Prix,OCO,Alpine,23,HARD,17,85.521,42.3,29.2,1.14
+Hungarian Grand Prix,OCO,Alpine,24,HARD,18,85.588,42.1,29.1,1.207
+Hungarian Grand Prix,OCO,Alpine,25,HARD,19,85.529,40.9,29.0,1.148
+Hungarian Grand Prix,OCO,Alpine,26,HARD,20,85.458,40.8,28.9,1.077
+Hungarian Grand Prix,OCO,Alpine,27,HARD,21,85.665,40.9,28.8,1.284
+Hungarian Grand Prix,OCO,Alpine,28,HARD,22,85.795,40.9,28.7,1.414
+Hungarian Grand Prix,OCO,Alpine,29,HARD,23,85.994,41.0,28.6,1.613
+Hungarian Grand Prix,OCO,Alpine,32,HARD,2,84.938,40.4,28.6,0.557
+Hungarian Grand Prix,OCO,Alpine,33,HARD,3,87.017,40.9,28.7,2.636
+Hungarian Grand Prix,OCO,Alpine,34,HARD,4,84.527,40.9,28.8,0.146
+Hungarian Grand Prix,OCO,Alpine,35,HARD,5,85.276,41.6,28.9,0.895
+Hungarian Grand Prix,OCO,Alpine,36,HARD,6,84.109,43.8,29.3,-0.272
+Hungarian Grand Prix,OCO,Alpine,37,HARD,7,84.181,44.5,29.3,-0.2
+Hungarian Grand Prix,OCO,Alpine,38,HARD,8,84.224,44.8,29.4,-0.157
+Hungarian Grand Prix,OCO,Alpine,39,HARD,9,84.426,45.6,29.4,0.045
+Hungarian Grand Prix,OCO,Alpine,40,HARD,10,84.22,46.3,29.5,-0.161
+Hungarian Grand Prix,OCO,Alpine,41,HARD,11,84.244,46.1,29.6,-0.137
+Hungarian Grand Prix,OCO,Alpine,42,HARD,12,84.237,46.2,29.7,-0.144
+Hungarian Grand Prix,OCO,Alpine,43,HARD,13,84.451,46.6,29.8,0.07
+Hungarian Grand Prix,OCO,Alpine,44,HARD,14,84.381,46.7,29.8,0.0
+Hungarian Grand Prix,OCO,Alpine,45,HARD,15,84.18,46.6,29.7,-0.201
+Hungarian Grand Prix,OCO,Alpine,46,HARD,16,84.179,47.0,29.6,-0.202
+Hungarian Grand Prix,OCO,Alpine,47,HARD,17,84.238,47.1,29.6,-0.143
+Hungarian Grand Prix,OCO,Alpine,48,HARD,18,84.104,46.1,29.7,-0.277
+Hungarian Grand Prix,OCO,Alpine,49,HARD,19,84.157,45.1,29.5,-0.224
+Hungarian Grand Prix,OCO,Alpine,50,HARD,20,84.109,46.1,29.3,-0.272
+Hungarian Grand Prix,OCO,Alpine,51,HARD,21,84.057,46.4,29.2,-0.324
+Hungarian Grand Prix,OCO,Alpine,52,HARD,22,85.311,44.9,29.2,0.93
+Hungarian Grand Prix,OCO,Alpine,53,HARD,23,85.621,44.9,29.1,1.24
+Hungarian Grand Prix,OCO,Alpine,54,HARD,24,84.485,45.2,29.1,0.104
+Hungarian Grand Prix,OCO,Alpine,55,HARD,25,84.636,44.2,29.0,0.255
+Hungarian Grand Prix,OCO,Alpine,56,HARD,26,84.826,43.9,29.0,0.445
+Hungarian Grand Prix,OCO,Alpine,57,HARD,27,89.856,44.9,29.1,5.475
+Hungarian Grand Prix,OCO,Alpine,58,HARD,28,86.404,45.8,29.4,2.023
+Hungarian Grand Prix,OCO,Alpine,59,HARD,29,84.858,46.3,29.4,0.477
+Hungarian Grand Prix,OCO,Alpine,60,HARD,30,84.645,46.4,29.6,0.264
+Hungarian Grand Prix,OCO,Alpine,63,HARD,33,85.747,46.7,30.1,1.366
+Hungarian Grand Prix,OCO,Alpine,66,SOFT,2,81.61,48.2,30.0,-2.771
+Hungarian Grand Prix,OCO,Alpine,67,SOFT,3,82.174,48.2,30.0,-2.207
+Hungarian Grand Prix,OCO,Alpine,68,SOFT,4,84.133,48.3,30.1,-0.248
+Hungarian Grand Prix,OCO,Alpine,69,SOFT,5,83.369,48.1,30.3,-1.012
+Hungarian Grand Prix,PER,Red Bull Racing,2,HARD,2,87.372,44.6,29.0,2.991
+Hungarian Grand Prix,PER,Red Bull Racing,3,HARD,3,86.051,44.6,28.9,1.67
+Hungarian Grand Prix,PER,Red Bull Racing,4,HARD,4,86.364,46.8,28.8,1.983
+Hungarian Grand Prix,PER,Red Bull Racing,5,HARD,5,86.461,46.8,28.8,2.08
+Hungarian Grand Prix,PER,Red Bull Racing,6,HARD,6,86.01,46.7,28.9,1.629
+Hungarian Grand Prix,PER,Red Bull Racing,7,HARD,7,85.24,47.4,28.9,0.859
+Hungarian Grand Prix,PER,Red Bull Racing,8,HARD,8,85.051,47.5,28.9,0.67
+Hungarian Grand Prix,PER,Red Bull Racing,9,HARD,9,84.197,46.8,28.8,-0.184
+Hungarian Grand Prix,PER,Red Bull Racing,10,HARD,10,84.847,46.5,28.8,0.466
+Hungarian Grand Prix,PER,Red Bull Racing,11,HARD,11,85.013,45.0,28.9,0.632
+Hungarian Grand Prix,PER,Red Bull Racing,12,HARD,12,85.126,43.9,29.0,0.745
+Hungarian Grand Prix,PER,Red Bull Racing,13,HARD,13,85.194,43.4,29.0,0.813
+Hungarian Grand Prix,PER,Red Bull Racing,14,HARD,14,85.924,44.1,28.9,1.543
+Hungarian Grand Prix,PER,Red Bull Racing,15,HARD,15,85.303,44.1,28.8,0.922
+Hungarian Grand Prix,PER,Red Bull Racing,16,HARD,16,85.364,42.7,28.9,0.983
+Hungarian Grand Prix,PER,Red Bull Racing,17,HARD,17,84.877,44.4,28.9,0.496
+Hungarian Grand Prix,PER,Red Bull Racing,18,HARD,18,85.188,45.2,28.9,0.807
+Hungarian Grand Prix,PER,Red Bull Racing,19,HARD,19,84.89,45.1,29.0,0.509
+Hungarian Grand Prix,PER,Red Bull Racing,20,HARD,20,84.827,44.5,29.3,0.446
+Hungarian Grand Prix,PER,Red Bull Racing,21,HARD,21,85.042,44.1,29.3,0.661
+Hungarian Grand Prix,PER,Red Bull Racing,22,HARD,22,85.118,43.6,29.2,0.737
+Hungarian Grand Prix,PER,Red Bull Racing,23,HARD,23,85.187,42.3,29.2,0.806
+Hungarian Grand Prix,PER,Red Bull Racing,24,HARD,24,86.52,42.1,29.1,2.139
+Hungarian Grand Prix,PER,Red Bull Racing,25,HARD,25,85.37,40.9,29.0,0.989
+Hungarian Grand Prix,PER,Red Bull Racing,26,HARD,26,85.68,40.8,28.9,1.299
+Hungarian Grand Prix,PER,Red Bull Racing,27,HARD,27,85.554,40.9,28.8,1.173
+Hungarian Grand Prix,PER,Red Bull Racing,30,MEDIUM,2,85.518,41.0,28.7,1.137
+Hungarian Grand Prix,PER,Red Bull Racing,31,MEDIUM,3,82.613,40.7,28.6,-1.768
+Hungarian Grand Prix,PER,Red Bull Racing,32,MEDIUM,4,82.822,40.4,28.6,-1.559
+Hungarian Grand Prix,PER,Red Bull Racing,33,MEDIUM,5,82.536,40.9,28.7,-1.845
+Hungarian Grand Prix,PER,Red Bull Racing,34,MEDIUM,6,82.938,40.9,28.8,-1.443
+Hungarian Grand Prix,PER,Red Bull Racing,35,MEDIUM,7,84.416,41.6,28.9,0.035
+Hungarian Grand Prix,PER,Red Bull Racing,36,MEDIUM,8,82.922,43.8,29.3,-1.459
+Hungarian Grand Prix,PER,Red Bull Racing,37,MEDIUM,9,84.5,44.5,29.3,0.119
+Hungarian Grand Prix,PER,Red Bull Racing,38,MEDIUM,10,82.197,44.8,29.4,-2.184
+Hungarian Grand Prix,PER,Red Bull Racing,39,MEDIUM,11,82.752,45.6,29.4,-1.629
+Hungarian Grand Prix,PER,Red Bull Racing,40,MEDIUM,12,82.577,46.3,29.5,-1.804
+Hungarian Grand Prix,PER,Red Bull Racing,41,MEDIUM,13,82.905,46.1,29.6,-1.476
+Hungarian Grand Prix,PER,Red Bull Racing,42,MEDIUM,14,82.539,46.2,29.7,-1.842
+Hungarian Grand Prix,PER,Red Bull Racing,43,MEDIUM,15,82.731,46.6,29.8,-1.65
+Hungarian Grand Prix,PER,Red Bull Racing,44,MEDIUM,16,82.923,46.7,29.8,-1.458
+Hungarian Grand Prix,PER,Red Bull Racing,45,MEDIUM,17,82.927,46.6,29.7,-1.454
+Hungarian Grand Prix,PER,Red Bull Racing,46,MEDIUM,18,83.579,47.0,29.6,-0.802
+Hungarian Grand Prix,PER,Red Bull Racing,49,MEDIUM,2,81.096,45.1,29.5,-3.285
+Hungarian Grand Prix,PER,Red Bull Racing,50,MEDIUM,3,81.299,46.1,29.3,-3.082
+Hungarian Grand Prix,PER,Red Bull Racing,51,MEDIUM,4,81.603,46.4,29.2,-2.778
+Hungarian Grand Prix,PER,Red Bull Racing,52,MEDIUM,5,81.584,44.9,29.2,-2.797
+Hungarian Grand Prix,PER,Red Bull Racing,53,MEDIUM,6,81.705,44.9,29.1,-2.676
+Hungarian Grand Prix,PER,Red Bull Racing,54,MEDIUM,7,81.577,45.2,29.1,-2.804
+Hungarian Grand Prix,PER,Red Bull Racing,55,MEDIUM,8,81.618,44.2,29.0,-2.763
+Hungarian Grand Prix,PER,Red Bull Racing,56,MEDIUM,9,81.902,43.9,29.0,-2.479
+Hungarian Grand Prix,PER,Red Bull Racing,57,MEDIUM,10,81.944,44.9,29.1,-2.437
+Hungarian Grand Prix,PER,Red Bull Racing,58,MEDIUM,11,82.151,45.8,29.4,-2.23
+Hungarian Grand Prix,PER,Red Bull Racing,59,MEDIUM,12,82.444,46.3,29.4,-1.937
+Hungarian Grand Prix,PER,Red Bull Racing,60,MEDIUM,13,82.645,46.4,29.6,-1.736
+Hungarian Grand Prix,PER,Red Bull Racing,61,MEDIUM,14,82.435,46.5,29.8,-1.946
+Hungarian Grand Prix,PER,Red Bull Racing,63,MEDIUM,16,82.891,46.7,30.1,-1.49
+Hungarian Grand Prix,PER,Red Bull Racing,64,MEDIUM,17,83.425,47.3,30.1,-0.956
+Hungarian Grand Prix,PER,Red Bull Racing,65,MEDIUM,18,84.173,47.6,30.1,-0.208
+Hungarian Grand Prix,PER,Red Bull Racing,66,MEDIUM,19,83.174,48.2,30.0,-1.207
+Hungarian Grand Prix,PER,Red Bull Racing,67,MEDIUM,20,83.257,48.2,30.0,-1.124
+Hungarian Grand Prix,PER,Red Bull Racing,68,MEDIUM,21,83.02,48.3,30.1,-1.361
+Hungarian Grand Prix,PER,Red Bull Racing,69,MEDIUM,22,83.523,48.1,30.3,-0.858
+Hungarian Grand Prix,PER,Red Bull Racing,70,MEDIUM,23,83.447,48.1,30.3,-0.934
+Hungarian Grand Prix,PIA,McLaren,2,MEDIUM,2,84.038,44.6,29.0,-0.343
+Hungarian Grand Prix,PIA,McLaren,3,MEDIUM,3,84.401,44.6,28.9,0.02
+Hungarian Grand Prix,PIA,McLaren,4,MEDIUM,4,84.115,46.8,28.8,-0.266
+Hungarian Grand Prix,PIA,McLaren,5,MEDIUM,5,83.796,46.8,28.8,-0.585
+Hungarian Grand Prix,PIA,McLaren,6,MEDIUM,6,83.846,46.7,28.9,-0.535
+Hungarian Grand Prix,PIA,McLaren,7,MEDIUM,7,84.11,47.4,28.9,-0.271
+Hungarian Grand Prix,PIA,McLaren,8,MEDIUM,8,83.892,47.5,28.9,-0.489
+Hungarian Grand Prix,PIA,McLaren,9,MEDIUM,9,84.206,46.8,28.8,-0.175
+Hungarian Grand Prix,PIA,McLaren,10,MEDIUM,10,84.257,46.5,28.8,-0.124
+Hungarian Grand Prix,PIA,McLaren,11,MEDIUM,11,84.062,45.0,28.9,-0.319
+Hungarian Grand Prix,PIA,McLaren,12,MEDIUM,12,83.893,43.9,29.0,-0.488
+Hungarian Grand Prix,PIA,McLaren,13,MEDIUM,13,83.887,43.4,29.0,-0.494
+Hungarian Grand Prix,PIA,McLaren,14,MEDIUM,14,84.683,44.1,28.9,0.302
+Hungarian Grand Prix,PIA,McLaren,15,MEDIUM,15,84.299,44.1,28.8,-0.082
+Hungarian Grand Prix,PIA,McLaren,16,MEDIUM,16,84.237,42.7,28.9,-0.144
+Hungarian Grand Prix,PIA,McLaren,17,MEDIUM,17,84.248,44.4,28.9,-0.133
+Hungarian Grand Prix,PIA,McLaren,20,HARD,3,83.603,44.5,29.3,-0.778
+Hungarian Grand Prix,PIA,McLaren,21,HARD,4,83.474,44.1,29.3,-0.907
+Hungarian Grand Prix,PIA,McLaren,22,HARD,5,83.267,43.6,29.2,-1.114
+Hungarian Grand Prix,PIA,McLaren,23,HARD,6,83.102,42.3,29.2,-1.279
+Hungarian Grand Prix,PIA,McLaren,24,HARD,7,83.095,42.1,29.1,-1.286
+Hungarian Grand Prix,PIA,McLaren,25,HARD,8,82.962,40.9,29.0,-1.419
+Hungarian Grand Prix,PIA,McLaren,26,HARD,9,82.654,40.8,28.9,-1.727
+Hungarian Grand Prix,PIA,McLaren,27,HARD,10,82.747,40.9,28.8,-1.634
+Hungarian Grand Prix,PIA,McLaren,28,HARD,11,82.79,40.9,28.7,-1.591
+Hungarian Grand Prix,PIA,McLaren,29,HARD,12,82.704,41.0,28.6,-1.677
+Hungarian Grand Prix,PIA,McLaren,30,HARD,13,83.041,41.0,28.7,-1.34
+Hungarian Grand Prix,PIA,McLaren,31,HARD,14,83.172,40.7,28.6,-1.209
+Hungarian Grand Prix,PIA,McLaren,32,HARD,15,83.397,40.4,28.6,-0.984
+Hungarian Grand Prix,PIA,McLaren,33,HARD,16,85.863,40.9,28.7,1.482
+Hungarian Grand Prix,PIA,McLaren,34,HARD,17,84.729,40.9,28.8,0.348
+Hungarian Grand Prix,PIA,McLaren,35,HARD,18,84.557,41.6,28.9,0.176
+Hungarian Grand Prix,PIA,McLaren,36,HARD,19,84.193,43.8,29.3,-0.188
+Hungarian Grand Prix,PIA,McLaren,37,HARD,20,84.384,44.5,29.3,0.003
+Hungarian Grand Prix,PIA,McLaren,38,HARD,21,84.171,44.8,29.4,-0.21
+Hungarian Grand Prix,PIA,McLaren,39,HARD,22,84.24,45.6,29.4,-0.141
+Hungarian Grand Prix,PIA,McLaren,40,HARD,23,83.76,46.3,29.5,-0.621
+Hungarian Grand Prix,PIA,McLaren,41,HARD,24,83.95,46.1,29.6,-0.431
+Hungarian Grand Prix,PIA,McLaren,42,HARD,25,84.071,46.2,29.7,-0.31
+Hungarian Grand Prix,PIA,McLaren,43,HARD,26,84.2,46.6,29.8,-0.181
+Hungarian Grand Prix,PIA,McLaren,44,HARD,27,84.033,46.7,29.8,-0.348
+Hungarian Grand Prix,PIA,McLaren,45,HARD,28,84.104,46.6,29.7,-0.277
+Hungarian Grand Prix,PIA,McLaren,46,HARD,29,84.211,47.0,29.6,-0.17
+Hungarian Grand Prix,PIA,McLaren,49,MEDIUM,3,82.39,45.1,29.5,-1.991
+Hungarian Grand Prix,PIA,McLaren,50,MEDIUM,4,81.863,46.1,29.3,-2.518
+Hungarian Grand Prix,PIA,McLaren,51,MEDIUM,5,81.716,46.4,29.2,-2.665
+Hungarian Grand Prix,PIA,McLaren,52,MEDIUM,6,81.861,44.9,29.2,-2.52
+Hungarian Grand Prix,PIA,McLaren,53,MEDIUM,7,82.367,44.9,29.1,-2.014
+Hungarian Grand Prix,PIA,McLaren,54,MEDIUM,8,82.161,45.2,29.1,-2.22
+Hungarian Grand Prix,PIA,McLaren,55,MEDIUM,9,81.858,44.2,29.0,-2.523
+Hungarian Grand Prix,PIA,McLaren,56,MEDIUM,10,82.191,43.9,29.0,-2.19
+Hungarian Grand Prix,PIA,McLaren,57,MEDIUM,11,82.505,44.9,29.1,-1.876
+Hungarian Grand Prix,PIA,McLaren,58,MEDIUM,12,82.431,45.8,29.4,-1.95
+Hungarian Grand Prix,PIA,McLaren,59,MEDIUM,13,82.008,46.3,29.4,-2.373
+Hungarian Grand Prix,PIA,McLaren,60,MEDIUM,14,82.542,46.4,29.6,-1.839
+Hungarian Grand Prix,PIA,McLaren,61,MEDIUM,15,82.06,46.5,29.8,-2.321
+Hungarian Grand Prix,PIA,McLaren,62,MEDIUM,16,82.157,46.9,29.8,-2.224
+Hungarian Grand Prix,PIA,McLaren,64,MEDIUM,18,83.06,47.3,30.1,-1.321
+Hungarian Grand Prix,PIA,McLaren,65,MEDIUM,19,82.771,47.6,30.1,-1.61
+Hungarian Grand Prix,PIA,McLaren,66,MEDIUM,20,82.645,48.2,30.0,-1.736
+Hungarian Grand Prix,PIA,McLaren,67,MEDIUM,21,82.62,48.2,30.0,-1.761
+Hungarian Grand Prix,PIA,McLaren,68,MEDIUM,22,82.999,48.3,30.1,-1.382
+Hungarian Grand Prix,PIA,McLaren,69,MEDIUM,23,82.597,48.1,30.3,-1.784
+Hungarian Grand Prix,PIA,McLaren,70,MEDIUM,24,82.927,48.1,30.3,-1.454
+Hungarian Grand Prix,RIC,RB,2,MEDIUM,2,86.602,44.6,29.0,2.221
+Hungarian Grand Prix,RIC,RB,3,MEDIUM,3,86.545,44.6,28.9,2.164
+Hungarian Grand Prix,RIC,RB,4,MEDIUM,4,86.208,46.8,28.8,1.827
+Hungarian Grand Prix,RIC,RB,5,MEDIUM,5,86.01,46.8,28.8,1.629
+Hungarian Grand Prix,RIC,RB,6,MEDIUM,6,85.717,46.7,28.9,1.336
+Hungarian Grand Prix,RIC,RB,9,HARD,2,84.708,46.8,28.8,0.327
+Hungarian Grand Prix,RIC,RB,10,HARD,3,85.145,46.5,28.8,0.764
+Hungarian Grand Prix,RIC,RB,11,HARD,4,84.905,45.0,28.9,0.524
+Hungarian Grand Prix,RIC,RB,12,HARD,5,84.81,43.9,29.0,0.429
+Hungarian Grand Prix,RIC,RB,13,HARD,6,85.269,43.4,29.0,0.888
+Hungarian Grand Prix,RIC,RB,14,HARD,7,85.384,44.1,28.9,1.003
+Hungarian Grand Prix,RIC,RB,15,HARD,8,86.242,44.1,28.8,1.861
+Hungarian Grand Prix,RIC,RB,16,HARD,9,85.67,42.7,28.9,1.289
+Hungarian Grand Prix,RIC,RB,17,HARD,10,85.531,44.4,28.9,1.15
+Hungarian Grand Prix,RIC,RB,18,HARD,11,85.803,45.2,28.9,1.422
+Hungarian Grand Prix,RIC,RB,19,HARD,12,85.634,45.1,29.0,1.253
+Hungarian Grand Prix,RIC,RB,20,HARD,13,85.467,44.5,29.3,1.086
+Hungarian Grand Prix,RIC,RB,21,HARD,14,85.573,44.1,29.3,1.192
+Hungarian Grand Prix,RIC,RB,22,HARD,15,85.4,43.6,29.2,1.019
+Hungarian Grand Prix,RIC,RB,23,HARD,16,85.664,42.3,29.2,1.283
+Hungarian Grand Prix,RIC,RB,24,HARD,17,85.611,42.1,29.1,1.23
+Hungarian Grand Prix,RIC,RB,25,HARD,18,85.247,40.9,29.0,0.866
+Hungarian Grand Prix,RIC,RB,26,HARD,19,85.689,40.8,28.9,1.308
+Hungarian Grand Prix,RIC,RB,27,HARD,20,85.931,40.9,28.8,1.55
+Hungarian Grand Prix,RIC,RB,30,HARD,2,82.64,41.0,28.7,-1.741
+Hungarian Grand Prix,RIC,RB,31,HARD,3,83.098,40.7,28.6,-1.283
+Hungarian Grand Prix,RIC,RB,32,HARD,4,83.611,40.4,28.6,-0.77
+Hungarian Grand Prix,RIC,RB,33,HARD,5,85.787,40.9,28.7,1.406
+Hungarian Grand Prix,RIC,RB,34,HARD,6,83.826,40.9,28.8,-0.555
+Hungarian Grand Prix,RIC,RB,35,HARD,7,83.656,41.6,28.9,-0.725
+Hungarian Grand Prix,RIC,RB,36,HARD,8,83.643,43.8,29.3,-0.738
+Hungarian Grand Prix,RIC,RB,37,HARD,9,83.689,44.5,29.3,-0.692
+Hungarian Grand Prix,RIC,RB,38,HARD,10,84.005,44.8,29.4,-0.376
+Hungarian Grand Prix,RIC,RB,39,HARD,11,85.353,45.6,29.4,0.972
+Hungarian Grand Prix,RIC,RB,40,HARD,12,84.046,46.3,29.5,-0.335
+Hungarian Grand Prix,RIC,RB,41,HARD,13,84.337,46.1,29.6,-0.044
+Hungarian Grand Prix,RIC,RB,42,HARD,14,84.481,46.2,29.7,0.1
+Hungarian Grand Prix,RIC,RB,43,HARD,15,85.182,46.6,29.8,0.801
+Hungarian Grand Prix,RIC,RB,44,HARD,16,83.982,46.7,29.8,-0.399
+Hungarian Grand Prix,RIC,RB,45,HARD,17,83.966,46.6,29.7,-0.415
+Hungarian Grand Prix,RIC,RB,46,HARD,18,83.838,47.0,29.6,-0.543
+Hungarian Grand Prix,RIC,RB,47,HARD,19,83.904,47.1,29.6,-0.477
+Hungarian Grand Prix,RIC,RB,48,HARD,20,84.01,46.1,29.7,-0.371
+Hungarian Grand Prix,RIC,RB,49,HARD,21,83.645,45.1,29.5,-0.736
+Hungarian Grand Prix,RIC,RB,50,HARD,22,83.549,46.1,29.3,-0.832
+Hungarian Grand Prix,RIC,RB,51,HARD,23,83.564,46.4,29.2,-0.817
+Hungarian Grand Prix,RIC,RB,52,HARD,24,83.443,44.9,29.2,-0.938
+Hungarian Grand Prix,RIC,RB,53,HARD,25,83.289,44.9,29.1,-1.092
+Hungarian Grand Prix,RIC,RB,54,HARD,26,83.2,45.2,29.1,-1.181
+Hungarian Grand Prix,RIC,RB,55,HARD,27,85.433,44.2,29.0,1.052
+Hungarian Grand Prix,RIC,RB,56,HARD,28,83.623,43.9,29.0,-0.758
+Hungarian Grand Prix,RIC,RB,57,HARD,29,83.561,44.9,29.1,-0.82
+Hungarian Grand Prix,RIC,RB,58,HARD,30,83.467,45.8,29.4,-0.914
+Hungarian Grand Prix,RIC,RB,59,HARD,31,83.829,46.3,29.4,-0.552
+Hungarian Grand Prix,RIC,RB,60,HARD,32,83.902,46.4,29.6,-0.479
+Hungarian Grand Prix,RIC,RB,61,HARD,33,83.92,46.5,29.8,-0.461
+Hungarian Grand Prix,RIC,RB,63,HARD,35,87.487,46.7,30.1,3.106
+Hungarian Grand Prix,RIC,RB,64,HARD,36,87.195,47.3,30.1,2.814
+Hungarian Grand Prix,RIC,RB,65,HARD,37,85.457,47.6,30.1,1.076
+Hungarian Grand Prix,RIC,RB,66,HARD,38,84.848,48.2,30.0,0.467
+Hungarian Grand Prix,RIC,RB,67,HARD,39,84.937,48.2,30.0,0.556
+Hungarian Grand Prix,RIC,RB,68,HARD,40,85.525,48.3,30.1,1.144
+Hungarian Grand Prix,RIC,RB,69,HARD,41,88.092,48.1,30.3,3.711
+Hungarian Grand Prix,RUS,Mercedes,2,HARD,2,86.918,44.6,29.0,2.537
+Hungarian Grand Prix,RUS,Mercedes,3,HARD,3,86.012,44.6,28.9,1.631
+Hungarian Grand Prix,RUS,Mercedes,4,HARD,4,86.339,46.8,28.8,1.958
+Hungarian Grand Prix,RUS,Mercedes,5,HARD,5,86.217,46.8,28.8,1.836
+Hungarian Grand Prix,RUS,Mercedes,6,HARD,6,85.967,46.7,28.9,1.586
+Hungarian Grand Prix,RUS,Mercedes,7,HARD,7,84.569,47.4,28.9,0.188
+Hungarian Grand Prix,RUS,Mercedes,8,HARD,8,85.157,47.5,28.9,0.776
+Hungarian Grand Prix,RUS,Mercedes,9,HARD,9,84.836,46.8,28.8,0.455
+Hungarian Grand Prix,RUS,Mercedes,10,HARD,10,85.057,46.5,28.8,0.676
+Hungarian Grand Prix,RUS,Mercedes,11,HARD,11,85.248,45.0,28.9,0.867
+Hungarian Grand Prix,RUS,Mercedes,12,HARD,12,85.094,43.9,29.0,0.713
+Hungarian Grand Prix,RUS,Mercedes,13,HARD,13,85.334,43.4,29.0,0.953
+Hungarian Grand Prix,RUS,Mercedes,14,HARD,14,85.737,44.1,28.9,1.356
+Hungarian Grand Prix,RUS,Mercedes,15,HARD,15,85.21,44.1,28.8,0.829
+Hungarian Grand Prix,RUS,Mercedes,16,HARD,16,85.298,42.7,28.9,0.917
+Hungarian Grand Prix,RUS,Mercedes,17,HARD,17,84.725,44.4,28.9,0.344
+Hungarian Grand Prix,RUS,Mercedes,18,HARD,18,85.092,45.2,28.9,0.711
+Hungarian Grand Prix,RUS,Mercedes,19,HARD,19,84.874,45.1,29.0,0.493
+Hungarian Grand Prix,RUS,Mercedes,20,HARD,20,84.748,44.5,29.3,0.367
+Hungarian Grand Prix,RUS,Mercedes,21,HARD,21,85.188,44.1,29.3,0.807
+Hungarian Grand Prix,RUS,Mercedes,22,HARD,22,84.999,43.6,29.2,0.618
+Hungarian Grand Prix,RUS,Mercedes,23,HARD,23,84.854,42.3,29.2,0.473
+Hungarian Grand Prix,RUS,Mercedes,24,HARD,24,85.414,42.1,29.1,1.033
+Hungarian Grand Prix,RUS,Mercedes,25,HARD,25,86.712,40.9,29.0,2.331
+Hungarian Grand Prix,RUS,Mercedes,26,HARD,26,85.773,40.8,28.9,1.392
+Hungarian Grand Prix,RUS,Mercedes,27,HARD,27,85.647,40.9,28.8,1.266
+Hungarian Grand Prix,RUS,Mercedes,28,HARD,28,85.819,40.9,28.7,1.438
+Hungarian Grand Prix,RUS,Mercedes,29,HARD,29,85.977,41.0,28.6,1.596
+Hungarian Grand Prix,RUS,Mercedes,30,HARD,30,84.762,41.0,28.7,0.381
+Hungarian Grand Prix,RUS,Mercedes,31,HARD,31,85.077,40.7,28.6,0.696
+Hungarian Grand Prix,RUS,Mercedes,32,HARD,32,85.407,40.4,28.6,1.026
+Hungarian Grand Prix,RUS,Mercedes,35,MEDIUM,2,82.516,41.6,28.9,-1.865
+Hungarian Grand Prix,RUS,Mercedes,36,MEDIUM,3,82.852,43.8,29.3,-1.529
+Hungarian Grand Prix,RUS,Mercedes,37,MEDIUM,4,82.83,44.5,29.3,-1.551
+Hungarian Grand Prix,RUS,Mercedes,38,MEDIUM,5,82.814,44.8,29.4,-1.567
+Hungarian Grand Prix,RUS,Mercedes,39,MEDIUM,6,82.275,45.6,29.4,-2.106
+Hungarian Grand Prix,RUS,Mercedes,40,MEDIUM,7,82.211,46.3,29.5,-2.17
+Hungarian Grand Prix,RUS,Mercedes,41,MEDIUM,8,82.61,46.1,29.6,-1.771
+Hungarian Grand Prix,RUS,Mercedes,42,MEDIUM,9,82.569,46.2,29.7,-1.812
+Hungarian Grand Prix,RUS,Mercedes,43,MEDIUM,10,82.908,46.6,29.8,-1.473
+Hungarian Grand Prix,RUS,Mercedes,44,MEDIUM,11,82.863,46.7,29.8,-1.518
+Hungarian Grand Prix,RUS,Mercedes,45,MEDIUM,12,82.88,46.6,29.7,-1.501
+Hungarian Grand Prix,RUS,Mercedes,46,MEDIUM,13,83.344,47.0,29.6,-1.037
+Hungarian Grand Prix,RUS,Mercedes,47,MEDIUM,14,83.102,47.1,29.6,-1.279
+Hungarian Grand Prix,RUS,Mercedes,48,MEDIUM,15,83.018,46.1,29.7,-1.363
+Hungarian Grand Prix,RUS,Mercedes,49,MEDIUM,16,82.691,45.1,29.5,-1.69
+Hungarian Grand Prix,RUS,Mercedes,50,MEDIUM,17,82.605,46.1,29.3,-1.776
+Hungarian Grand Prix,RUS,Mercedes,51,MEDIUM,18,82.711,46.4,29.2,-1.67
+Hungarian Grand Prix,RUS,Mercedes,52,MEDIUM,19,82.924,44.9,29.2,-1.457
+Hungarian Grand Prix,RUS,Mercedes,55,HARD,2,80.305,44.2,29.0,-4.076
+Hungarian Grand Prix,RUS,Mercedes,56,HARD,3,81.02,43.9,29.0,-3.361
+Hungarian Grand Prix,RUS,Mercedes,57,HARD,4,81.304,44.9,29.1,-3.077
+Hungarian Grand Prix,RUS,Mercedes,58,HARD,5,81.563,45.8,29.4,-2.818
+Hungarian Grand Prix,RUS,Mercedes,59,HARD,6,81.706,46.3,29.4,-2.675
+Hungarian Grand Prix,RUS,Mercedes,60,HARD,7,82.159,46.4,29.6,-2.222
+Hungarian Grand Prix,RUS,Mercedes,61,HARD,8,83.0,46.5,29.8,-1.381
+Hungarian Grand Prix,RUS,Mercedes,63,HARD,10,82.192,46.7,30.1,-2.189
+Hungarian Grand Prix,RUS,Mercedes,64,HARD,11,82.928,47.3,30.1,-1.453
+Hungarian Grand Prix,RUS,Mercedes,65,HARD,12,82.963,47.6,30.1,-1.418
+Hungarian Grand Prix,RUS,Mercedes,66,HARD,13,83.071,48.2,30.0,-1.31
+Hungarian Grand Prix,RUS,Mercedes,67,HARD,14,82.658,48.2,30.0,-1.723
+Hungarian Grand Prix,RUS,Mercedes,68,HARD,15,82.685,48.3,30.1,-1.696
+Hungarian Grand Prix,RUS,Mercedes,69,HARD,16,83.58,48.1,30.3,-0.801
+Hungarian Grand Prix,RUS,Mercedes,70,HARD,17,84.063,48.1,30.3,-0.318
+Hungarian Grand Prix,SAI,Ferrari,2,MEDIUM,2,86.038,44.6,29.0,1.657
+Hungarian Grand Prix,SAI,Ferrari,3,MEDIUM,3,84.871,44.6,28.9,0.49
+Hungarian Grand Prix,SAI,Ferrari,4,MEDIUM,4,85.043,46.8,28.8,0.662
+Hungarian Grand Prix,SAI,Ferrari,5,MEDIUM,5,84.52,46.8,28.8,0.139
+Hungarian Grand Prix,SAI,Ferrari,6,MEDIUM,6,84.526,46.7,28.9,0.145
+Hungarian Grand Prix,SAI,Ferrari,7,MEDIUM,7,84.049,47.4,28.9,-0.332
+Hungarian Grand Prix,SAI,Ferrari,8,MEDIUM,8,84.408,47.5,28.9,0.027
+Hungarian Grand Prix,SAI,Ferrari,9,MEDIUM,9,84.29,46.8,28.8,-0.091
+Hungarian Grand Prix,SAI,Ferrari,10,MEDIUM,10,84.606,46.5,28.8,0.225
+Hungarian Grand Prix,SAI,Ferrari,11,MEDIUM,11,84.663,45.0,28.9,0.282
+Hungarian Grand Prix,SAI,Ferrari,12,MEDIUM,12,84.555,43.9,29.0,0.174
+Hungarian Grand Prix,SAI,Ferrari,13,MEDIUM,13,84.989,43.4,29.0,0.608
+Hungarian Grand Prix,SAI,Ferrari,14,MEDIUM,14,84.927,44.1,28.9,0.546
+Hungarian Grand Prix,SAI,Ferrari,15,MEDIUM,15,84.819,44.1,28.8,0.438
+Hungarian Grand Prix,SAI,Ferrari,16,MEDIUM,16,84.879,42.7,28.9,0.498
+Hungarian Grand Prix,SAI,Ferrari,17,MEDIUM,17,85.02,44.4,28.9,0.639
+Hungarian Grand Prix,SAI,Ferrari,18,MEDIUM,18,84.851,45.2,28.9,0.47
+Hungarian Grand Prix,SAI,Ferrari,19,MEDIUM,19,84.773,45.1,29.0,0.392
+Hungarian Grand Prix,SAI,Ferrari,20,MEDIUM,20,84.787,44.5,29.3,0.406
+Hungarian Grand Prix,SAI,Ferrari,23,HARD,2,84.004,42.3,29.2,-0.377
+Hungarian Grand Prix,SAI,Ferrari,24,HARD,3,83.713,42.1,29.1,-0.668
+Hungarian Grand Prix,SAI,Ferrari,25,HARD,4,84.612,40.9,29.0,0.231
+Hungarian Grand Prix,SAI,Ferrari,26,HARD,5,83.925,40.8,28.9,-0.456
+Hungarian Grand Prix,SAI,Ferrari,27,HARD,6,83.226,40.9,28.8,-1.155
+Hungarian Grand Prix,SAI,Ferrari,28,HARD,7,82.908,40.9,28.7,-1.473
+Hungarian Grand Prix,SAI,Ferrari,29,HARD,8,82.918,41.0,28.6,-1.463
+Hungarian Grand Prix,SAI,Ferrari,30,HARD,9,83.017,41.0,28.7,-1.364
+Hungarian Grand Prix,SAI,Ferrari,31,HARD,10,82.93,40.7,28.6,-1.451
+Hungarian Grand Prix,SAI,Ferrari,32,HARD,11,83.048,40.4,28.6,-1.333
+Hungarian Grand Prix,SAI,Ferrari,33,HARD,12,83.269,40.9,28.7,-1.112
+Hungarian Grand Prix,SAI,Ferrari,34,HARD,13,83.489,40.9,28.8,-0.892
+Hungarian Grand Prix,SAI,Ferrari,35,HARD,14,83.769,41.6,28.9,-0.612
+Hungarian Grand Prix,SAI,Ferrari,36,HARD,15,83.779,43.8,29.3,-0.602
+Hungarian Grand Prix,SAI,Ferrari,37,HARD,16,83.981,44.5,29.3,-0.4
+Hungarian Grand Prix,SAI,Ferrari,38,HARD,17,83.695,44.8,29.4,-0.686
+Hungarian Grand Prix,SAI,Ferrari,39,HARD,18,83.557,45.6,29.4,-0.824
+Hungarian Grand Prix,SAI,Ferrari,40,HARD,19,84.07,46.3,29.5,-0.311
+Hungarian Grand Prix,SAI,Ferrari,41,HARD,20,83.876,46.1,29.6,-0.505
+Hungarian Grand Prix,SAI,Ferrari,42,HARD,21,83.654,46.2,29.7,-0.727
+Hungarian Grand Prix,SAI,Ferrari,43,HARD,22,83.874,46.6,29.8,-0.507
+Hungarian Grand Prix,SAI,Ferrari,44,HARD,23,84.093,46.7,29.8,-0.288
+Hungarian Grand Prix,SAI,Ferrari,45,HARD,24,84.116,46.6,29.7,-0.265
+Hungarian Grand Prix,SAI,Ferrari,46,HARD,25,84.078,47.0,29.6,-0.303
+Hungarian Grand Prix,SAI,Ferrari,49,MEDIUM,2,82.097,45.1,29.5,-2.284
+Hungarian Grand Prix,SAI,Ferrari,50,MEDIUM,3,81.557,46.1,29.3,-2.824
+Hungarian Grand Prix,SAI,Ferrari,51,MEDIUM,4,81.87,46.4,29.2,-2.511
+Hungarian Grand Prix,SAI,Ferrari,52,MEDIUM,5,82.187,44.9,29.2,-2.194
+Hungarian Grand Prix,SAI,Ferrari,53,MEDIUM,6,81.441,44.9,29.1,-2.94
+Hungarian Grand Prix,SAI,Ferrari,54,MEDIUM,7,81.491,45.2,29.1,-2.89
+Hungarian Grand Prix,SAI,Ferrari,55,MEDIUM,8,81.748,44.2,29.0,-2.633
+Hungarian Grand Prix,SAI,Ferrari,56,MEDIUM,9,82.234,43.9,29.0,-2.147
+Hungarian Grand Prix,SAI,Ferrari,57,MEDIUM,10,82.457,44.9,29.1,-1.924
+Hungarian Grand Prix,SAI,Ferrari,58,MEDIUM,11,83.61,45.8,29.4,-0.771
+Hungarian Grand Prix,SAI,Ferrari,59,MEDIUM,12,82.281,46.3,29.4,-2.1
+Hungarian Grand Prix,SAI,Ferrari,60,MEDIUM,13,82.495,46.4,29.6,-1.886
+Hungarian Grand Prix,SAI,Ferrari,61,MEDIUM,14,82.724,46.5,29.8,-1.657
+Hungarian Grand Prix,SAI,Ferrari,62,MEDIUM,15,82.869,46.9,29.8,-1.512
+Hungarian Grand Prix,SAI,Ferrari,64,MEDIUM,17,83.679,47.3,30.1,-0.702
+Hungarian Grand Prix,SAI,Ferrari,65,MEDIUM,18,83.392,47.6,30.1,-0.989
+Hungarian Grand Prix,SAI,Ferrari,66,MEDIUM,19,83.265,48.2,30.0,-1.116
+Hungarian Grand Prix,SAI,Ferrari,67,MEDIUM,20,83.095,48.2,30.0,-1.286
+Hungarian Grand Prix,SAI,Ferrari,68,MEDIUM,21,83.102,48.3,30.1,-1.279
+Hungarian Grand Prix,SAI,Ferrari,69,MEDIUM,22,83.076,48.1,30.3,-1.305
+Hungarian Grand Prix,SAI,Ferrari,70,MEDIUM,23,83.336,48.1,30.3,-1.045
+Hungarian Grand Prix,SAR,Williams,2,MEDIUM,2,86.841,44.6,29.0,2.46
+Hungarian Grand Prix,SAR,Williams,3,MEDIUM,3,85.954,44.6,28.9,1.573
+Hungarian Grand Prix,SAR,Williams,4,MEDIUM,4,86.265,46.8,28.8,1.884
+Hungarian Grand Prix,SAR,Williams,5,MEDIUM,5,86.475,46.8,28.8,2.094
+Hungarian Grand Prix,SAR,Williams,6,MEDIUM,6,86.082,46.7,28.9,1.701
+Hungarian Grand Prix,SAR,Williams,7,MEDIUM,7,85.07,47.4,28.9,0.689
+Hungarian Grand Prix,SAR,Williams,10,HARD,2,84.838,46.5,28.8,0.457
+Hungarian Grand Prix,SAR,Williams,11,HARD,3,84.735,45.0,28.9,0.354
+Hungarian Grand Prix,SAR,Williams,12,HARD,4,84.735,43.9,29.0,0.354
+Hungarian Grand Prix,SAR,Williams,13,HARD,5,84.975,43.4,29.0,0.594
+Hungarian Grand Prix,SAR,Williams,14,HARD,6,85.083,44.1,28.9,0.702
+Hungarian Grand Prix,SAR,Williams,15,HARD,7,85.431,44.1,28.8,1.05
+Hungarian Grand Prix,SAR,Williams,16,HARD,8,85.593,42.7,28.9,1.212
+Hungarian Grand Prix,SAR,Williams,17,HARD,9,86.182,44.4,28.9,1.801
+Hungarian Grand Prix,SAR,Williams,18,HARD,10,86.038,45.2,28.9,1.657
+Hungarian Grand Prix,SAR,Williams,19,HARD,11,85.671,45.1,29.0,1.29
+Hungarian Grand Prix,SAR,Williams,20,HARD,12,85.613,44.5,29.3,1.232
+Hungarian Grand Prix,SAR,Williams,21,HARD,13,85.661,44.1,29.3,1.28
+Hungarian Grand Prix,SAR,Williams,22,HARD,14,85.628,43.6,29.2,1.247
+Hungarian Grand Prix,SAR,Williams,23,HARD,15,85.469,42.3,29.2,1.088
+Hungarian Grand Prix,SAR,Williams,24,HARD,16,85.519,42.1,29.1,1.138
+Hungarian Grand Prix,SAR,Williams,25,HARD,17,85.535,40.9,29.0,1.154
+Hungarian Grand Prix,SAR,Williams,26,HARD,18,85.306,40.8,28.9,0.925
+Hungarian Grand Prix,SAR,Williams,27,HARD,19,85.503,40.9,28.8,1.122
+Hungarian Grand Prix,SAR,Williams,28,HARD,20,85.4,40.9,28.7,1.019
+Hungarian Grand Prix,SAR,Williams,29,HARD,21,85.926,41.0,28.6,1.545
+Hungarian Grand Prix,SAR,Williams,30,HARD,22,85.921,41.0,28.7,1.54
+Hungarian Grand Prix,SAR,Williams,31,HARD,23,85.494,40.7,28.6,1.113
+Hungarian Grand Prix,SAR,Williams,32,HARD,24,85.437,40.4,28.6,1.056
+Hungarian Grand Prix,SAR,Williams,35,HARD,2,85.047,41.6,28.9,0.666
+Hungarian Grand Prix,SAR,Williams,36,HARD,3,84.315,43.8,29.3,-0.066
+Hungarian Grand Prix,SAR,Williams,37,HARD,4,84.238,44.5,29.3,-0.143
+Hungarian Grand Prix,SAR,Williams,38,HARD,5,84.221,44.8,29.4,-0.16
+Hungarian Grand Prix,SAR,Williams,39,HARD,6,84.497,45.6,29.4,0.116
+Hungarian Grand Prix,SAR,Williams,40,HARD,7,84.323,46.3,29.5,-0.058
+Hungarian Grand Prix,SAR,Williams,41,HARD,8,84.279,46.1,29.6,-0.102
+Hungarian Grand Prix,SAR,Williams,42,HARD,9,84.155,46.2,29.7,-0.226
+Hungarian Grand Prix,SAR,Williams,43,HARD,10,84.359,46.6,29.8,-0.022
+Hungarian Grand Prix,SAR,Williams,44,HARD,11,84.716,46.7,29.8,0.335
+Hungarian Grand Prix,SAR,Williams,45,HARD,12,84.394,46.6,29.7,0.013
+Hungarian Grand Prix,SAR,Williams,46,HARD,13,84.462,47.0,29.6,0.081
+Hungarian Grand Prix,SAR,Williams,47,HARD,14,84.274,47.1,29.6,-0.107
+Hungarian Grand Prix,SAR,Williams,48,HARD,15,84.261,46.1,29.7,-0.12
+Hungarian Grand Prix,SAR,Williams,49,HARD,16,84.17,45.1,29.5,-0.211
+Hungarian Grand Prix,SAR,Williams,50,HARD,17,84.25,46.1,29.3,-0.131
+Hungarian Grand Prix,SAR,Williams,51,HARD,18,85.427,46.4,29.2,1.046
+Hungarian Grand Prix,SAR,Williams,52,HARD,19,85.587,44.9,29.2,1.206
+Hungarian Grand Prix,SAR,Williams,53,HARD,20,84.09,44.9,29.1,-0.291
+Hungarian Grand Prix,SAR,Williams,54,HARD,21,84.256,45.2,29.1,-0.125
+Hungarian Grand Prix,SAR,Williams,55,HARD,22,84.487,44.2,29.0,0.106
+Hungarian Grand Prix,SAR,Williams,56,HARD,23,87.945,43.9,29.0,3.564
+Hungarian Grand Prix,SAR,Williams,57,HARD,24,86.392,44.9,29.1,2.011
+Hungarian Grand Prix,SAR,Williams,58,HARD,25,85.751,45.8,29.4,1.37
+Hungarian Grand Prix,SAR,Williams,59,HARD,26,84.935,46.3,29.4,0.554
+Hungarian Grand Prix,SAR,Williams,60,HARD,27,85.004,46.4,29.6,0.623
+Hungarian Grand Prix,SAR,Williams,62,HARD,29,85.867,46.9,29.8,1.486
+Hungarian Grand Prix,SAR,Williams,65,SOFT,2,80.561,47.6,30.1,-3.82
+Hungarian Grand Prix,SAR,Williams,66,SOFT,3,82.299,48.2,30.0,-2.082
+Hungarian Grand Prix,SAR,Williams,67,SOFT,4,82.189,48.2,30.0,-2.192
+Hungarian Grand Prix,SAR,Williams,68,SOFT,5,81.789,48.3,30.1,-2.592
+Hungarian Grand Prix,SAR,Williams,69,SOFT,6,81.843,48.1,30.3,-2.538
+Hungarian Grand Prix,STR,Aston Martin,2,SOFT,5,86.376,44.6,29.0,1.995
+Hungarian Grand Prix,STR,Aston Martin,3,SOFT,6,86.471,44.6,28.9,2.09
+Hungarian Grand Prix,STR,Aston Martin,4,SOFT,7,86.069,46.8,28.8,1.688
+Hungarian Grand Prix,STR,Aston Martin,5,SOFT,8,85.926,46.8,28.8,1.545
+Hungarian Grand Prix,STR,Aston Martin,6,SOFT,9,85.838,46.7,28.9,1.457
+Hungarian Grand Prix,STR,Aston Martin,7,SOFT,10,84.814,47.4,28.9,0.433
+Hungarian Grand Prix,STR,Aston Martin,8,SOFT,11,84.4,47.5,28.9,0.019
+Hungarian Grand Prix,STR,Aston Martin,9,SOFT,12,84.601,46.8,28.8,0.22
+Hungarian Grand Prix,STR,Aston Martin,10,SOFT,13,84.929,46.5,28.8,0.548
+Hungarian Grand Prix,STR,Aston Martin,11,SOFT,14,84.764,45.0,28.9,0.383
+Hungarian Grand Prix,STR,Aston Martin,12,SOFT,15,84.813,43.9,29.0,0.432
+Hungarian Grand Prix,STR,Aston Martin,13,SOFT,16,85.366,43.4,29.0,0.985
+Hungarian Grand Prix,STR,Aston Martin,16,MEDIUM,3,84.322,42.7,28.9,-0.059
+Hungarian Grand Prix,STR,Aston Martin,17,MEDIUM,4,85.634,44.4,28.9,1.253
+Hungarian Grand Prix,STR,Aston Martin,18,MEDIUM,5,85.007,45.2,28.9,0.626
+Hungarian Grand Prix,STR,Aston Martin,19,MEDIUM,6,85.119,45.1,29.0,0.738
+Hungarian Grand Prix,STR,Aston Martin,20,MEDIUM,7,84.747,44.5,29.3,0.366
+Hungarian Grand Prix,STR,Aston Martin,21,MEDIUM,8,85.063,44.1,29.3,0.682
+Hungarian Grand Prix,STR,Aston Martin,22,MEDIUM,9,84.807,43.6,29.2,0.426
+Hungarian Grand Prix,STR,Aston Martin,23,MEDIUM,10,85.801,42.3,29.2,1.42
+Hungarian Grand Prix,STR,Aston Martin,24,MEDIUM,11,85.558,42.1,29.1,1.177
+Hungarian Grand Prix,STR,Aston Martin,25,MEDIUM,12,85.743,40.9,29.0,1.362
+Hungarian Grand Prix,STR,Aston Martin,26,MEDIUM,13,85.992,40.8,28.9,1.611
+Hungarian Grand Prix,STR,Aston Martin,27,MEDIUM,14,86.225,40.9,28.8,1.844
+Hungarian Grand Prix,STR,Aston Martin,28,MEDIUM,15,84.903,40.9,28.7,0.522
+Hungarian Grand Prix,STR,Aston Martin,29,MEDIUM,16,84.409,41.0,28.6,0.028
+Hungarian Grand Prix,STR,Aston Martin,30,MEDIUM,17,84.176,41.0,28.7,-0.205
+Hungarian Grand Prix,STR,Aston Martin,31,MEDIUM,18,84.439,40.7,28.6,0.058
+Hungarian Grand Prix,STR,Aston Martin,32,MEDIUM,19,84.233,40.4,28.6,-0.148
+Hungarian Grand Prix,STR,Aston Martin,33,MEDIUM,20,84.743,40.9,28.7,0.362
+Hungarian Grand Prix,STR,Aston Martin,34,MEDIUM,21,84.849,40.9,28.8,0.468
+Hungarian Grand Prix,STR,Aston Martin,35,MEDIUM,22,84.497,41.6,28.9,0.116
+Hungarian Grand Prix,STR,Aston Martin,36,MEDIUM,23,85.8,43.8,29.3,1.419
+Hungarian Grand Prix,STR,Aston Martin,37,MEDIUM,24,84.94,44.5,29.3,0.559
+Hungarian Grand Prix,STR,Aston Martin,38,MEDIUM,25,85.623,44.8,29.4,1.242
+Hungarian Grand Prix,STR,Aston Martin,39,MEDIUM,26,84.328,45.6,29.4,-0.053
+Hungarian Grand Prix,STR,Aston Martin,40,MEDIUM,27,84.379,46.3,29.5,-0.002
+Hungarian Grand Prix,STR,Aston Martin,41,MEDIUM,28,84.445,46.1,29.6,0.064
+Hungarian Grand Prix,STR,Aston Martin,42,MEDIUM,29,84.463,46.2,29.7,0.082
+Hungarian Grand Prix,STR,Aston Martin,43,MEDIUM,30,84.594,46.6,29.8,0.213
+Hungarian Grand Prix,STR,Aston Martin,44,MEDIUM,31,84.749,46.7,29.8,0.368
+Hungarian Grand Prix,STR,Aston Martin,47,HARD,3,82.836,47.1,29.6,-1.545
+Hungarian Grand Prix,STR,Aston Martin,48,HARD,4,82.338,46.1,29.7,-2.043
+Hungarian Grand Prix,STR,Aston Martin,49,HARD,5,82.778,45.1,29.5,-1.603
+Hungarian Grand Prix,STR,Aston Martin,50,HARD,6,82.628,46.1,29.3,-1.753
+Hungarian Grand Prix,STR,Aston Martin,51,HARD,7,83.071,46.4,29.2,-1.31
+Hungarian Grand Prix,STR,Aston Martin,52,HARD,8,82.675,44.9,29.2,-1.706
+Hungarian Grand Prix,STR,Aston Martin,53,HARD,9,82.826,44.9,29.1,-1.555
+Hungarian Grand Prix,STR,Aston Martin,54,HARD,10,82.938,45.2,29.1,-1.443
+Hungarian Grand Prix,STR,Aston Martin,55,HARD,11,82.648,44.2,29.0,-1.733
+Hungarian Grand Prix,STR,Aston Martin,56,HARD,12,82.791,43.9,29.0,-1.59
+Hungarian Grand Prix,STR,Aston Martin,57,HARD,13,82.929,44.9,29.1,-1.452
+Hungarian Grand Prix,STR,Aston Martin,58,HARD,14,83.052,45.8,29.4,-1.329
+Hungarian Grand Prix,STR,Aston Martin,59,HARD,15,83.017,46.3,29.4,-1.364
+Hungarian Grand Prix,STR,Aston Martin,60,HARD,16,83.361,46.4,29.6,-1.02
+Hungarian Grand Prix,STR,Aston Martin,61,HARD,17,83.024,46.5,29.8,-1.357
+Hungarian Grand Prix,STR,Aston Martin,63,HARD,19,83.829,46.7,30.1,-0.552
+Hungarian Grand Prix,STR,Aston Martin,64,HARD,20,83.773,47.3,30.1,-0.608
+Hungarian Grand Prix,STR,Aston Martin,65,HARD,21,83.183,47.6,30.1,-1.198
+Hungarian Grand Prix,STR,Aston Martin,66,HARD,22,83.425,48.2,30.0,-0.956
+Hungarian Grand Prix,STR,Aston Martin,67,HARD,23,83.757,48.2,30.0,-0.624
+Hungarian Grand Prix,STR,Aston Martin,68,HARD,24,83.787,48.3,30.1,-0.594
+Hungarian Grand Prix,STR,Aston Martin,69,HARD,25,84.387,48.1,30.3,0.006
+Hungarian Grand Prix,STR,Aston Martin,70,HARD,26,84.443,48.1,30.3,0.062
+Hungarian Grand Prix,TSU,RB,2,MEDIUM,2,86.461,44.6,29.0,2.08
+Hungarian Grand Prix,TSU,RB,3,MEDIUM,3,86.681,44.6,28.9,2.3
+Hungarian Grand Prix,TSU,RB,4,MEDIUM,4,86.192,46.8,28.8,1.811
+Hungarian Grand Prix,TSU,RB,5,MEDIUM,5,85.887,46.8,28.8,1.506
+Hungarian Grand Prix,TSU,RB,6,MEDIUM,6,86.079,46.7,28.9,1.698
+Hungarian Grand Prix,TSU,RB,7,MEDIUM,7,84.546,47.4,28.9,0.165
+Hungarian Grand Prix,TSU,RB,8,MEDIUM,8,84.629,47.5,28.9,0.248
+Hungarian Grand Prix,TSU,RB,9,MEDIUM,9,84.541,46.8,28.8,0.16
+Hungarian Grand Prix,TSU,RB,10,MEDIUM,10,84.695,46.5,28.8,0.314
+Hungarian Grand Prix,TSU,RB,11,MEDIUM,11,84.638,45.0,28.9,0.257
+Hungarian Grand Prix,TSU,RB,12,MEDIUM,12,84.725,43.9,29.0,0.344
+Hungarian Grand Prix,TSU,RB,13,MEDIUM,13,85.314,43.4,29.0,0.933
+Hungarian Grand Prix,TSU,RB,14,MEDIUM,14,85.369,44.1,28.9,0.988
+Hungarian Grand Prix,TSU,RB,15,MEDIUM,15,84.796,44.1,28.8,0.415
+Hungarian Grand Prix,TSU,RB,16,MEDIUM,16,84.898,42.7,28.9,0.517
+Hungarian Grand Prix,TSU,RB,17,MEDIUM,17,85.093,44.4,28.9,0.712
+Hungarian Grand Prix,TSU,RB,18,MEDIUM,18,86.101,45.2,28.9,1.72
+Hungarian Grand Prix,TSU,RB,19,MEDIUM,19,85.376,45.1,29.0,0.995
+Hungarian Grand Prix,TSU,RB,20,MEDIUM,20,85.258,44.5,29.3,0.877
+Hungarian Grand Prix,TSU,RB,21,MEDIUM,21,85.469,44.1,29.3,1.088
+Hungarian Grand Prix,TSU,RB,22,MEDIUM,22,85.546,43.6,29.2,1.165
+Hungarian Grand Prix,TSU,RB,23,MEDIUM,23,85.26,42.3,29.2,0.879
+Hungarian Grand Prix,TSU,RB,24,MEDIUM,24,86.283,42.1,29.1,1.902
+Hungarian Grand Prix,TSU,RB,25,MEDIUM,25,85.654,40.9,29.0,1.273
+Hungarian Grand Prix,TSU,RB,26,MEDIUM,26,86.937,40.8,28.9,2.556
+Hungarian Grand Prix,TSU,RB,27,MEDIUM,27,85.762,40.9,28.8,1.381
+Hungarian Grand Prix,TSU,RB,28,MEDIUM,28,85.787,40.9,28.7,1.406
+Hungarian Grand Prix,TSU,RB,31,HARD,2,83.848,40.7,28.6,-0.533
+Hungarian Grand Prix,TSU,RB,32,HARD,3,83.745,40.4,28.6,-0.636
+Hungarian Grand Prix,TSU,RB,33,HARD,4,85.2,40.9,28.7,0.819
+Hungarian Grand Prix,TSU,RB,34,HARD,5,84.094,40.9,28.8,-0.287
+Hungarian Grand Prix,TSU,RB,35,HARD,6,84.079,41.6,28.9,-0.302
+Hungarian Grand Prix,TSU,RB,36,HARD,7,84.67,43.8,29.3,0.289
+Hungarian Grand Prix,TSU,RB,37,HARD,8,85.245,44.5,29.3,0.864
+Hungarian Grand Prix,TSU,RB,38,HARD,9,84.513,44.8,29.4,0.132
+Hungarian Grand Prix,TSU,RB,39,HARD,10,84.631,45.6,29.4,0.25
+Hungarian Grand Prix,TSU,RB,40,HARD,11,84.271,46.3,29.5,-0.11
+Hungarian Grand Prix,TSU,RB,41,HARD,12,84.412,46.1,29.6,0.031
+Hungarian Grand Prix,TSU,RB,42,HARD,13,84.34,46.2,29.7,-0.041
+Hungarian Grand Prix,TSU,RB,43,HARD,14,84.583,46.6,29.8,0.202
+Hungarian Grand Prix,TSU,RB,44,HARD,15,84.591,46.7,29.8,0.21
+Hungarian Grand Prix,TSU,RB,45,HARD,16,84.575,46.6,29.7,0.194
+Hungarian Grand Prix,TSU,RB,46,HARD,17,84.108,47.0,29.6,-0.273
+Hungarian Grand Prix,TSU,RB,47,HARD,18,84.103,47.1,29.6,-0.278
+Hungarian Grand Prix,TSU,RB,48,HARD,19,84.695,46.1,29.7,0.314
+Hungarian Grand Prix,TSU,RB,49,HARD,20,84.101,45.1,29.5,-0.28
+Hungarian Grand Prix,TSU,RB,50,HARD,21,83.996,46.1,29.3,-0.385
+Hungarian Grand Prix,TSU,RB,51,HARD,22,83.827,46.4,29.2,-0.554
+Hungarian Grand Prix,TSU,RB,52,HARD,23,83.64,44.9,29.2,-0.741
+Hungarian Grand Prix,TSU,RB,53,HARD,24,83.696,44.9,29.1,-0.685
+Hungarian Grand Prix,TSU,RB,54,HARD,25,83.557,45.2,29.1,-0.824
+Hungarian Grand Prix,TSU,RB,55,HARD,26,83.664,44.2,29.0,-0.717
+Hungarian Grand Prix,TSU,RB,56,HARD,27,83.59,43.9,29.0,-0.791
+Hungarian Grand Prix,TSU,RB,57,HARD,28,83.533,44.9,29.1,-0.848
+Hungarian Grand Prix,TSU,RB,58,HARD,29,83.84,45.8,29.4,-0.541
+Hungarian Grand Prix,TSU,RB,59,HARD,30,83.918,46.3,29.4,-0.463
+Hungarian Grand Prix,TSU,RB,60,HARD,31,83.792,46.4,29.6,-0.589
+Hungarian Grand Prix,TSU,RB,61,HARD,32,83.728,46.5,29.8,-0.653
+Hungarian Grand Prix,TSU,RB,63,HARD,34,84.013,46.7,30.1,-0.368
+Hungarian Grand Prix,TSU,RB,64,HARD,35,84.217,47.3,30.1,-0.164
+Hungarian Grand Prix,TSU,RB,65,HARD,36,84.149,47.6,30.1,-0.232
+Hungarian Grand Prix,TSU,RB,66,HARD,37,84.059,48.2,30.0,-0.322
+Hungarian Grand Prix,TSU,RB,67,HARD,38,84.223,48.2,30.0,-0.158
+Hungarian Grand Prix,TSU,RB,68,HARD,39,84.314,48.3,30.1,-0.067
+Hungarian Grand Prix,TSU,RB,69,HARD,40,84.338,48.1,30.3,-0.043
+Hungarian Grand Prix,TSU,RB,70,HARD,41,84.741,48.1,30.3,0.36
+Hungarian Grand Prix,VER,Red Bull Racing,2,MEDIUM,2,84.026,44.6,29.0,-0.355
+Hungarian Grand Prix,VER,Red Bull Racing,3,MEDIUM,3,84.075,44.6,28.9,-0.306
+Hungarian Grand Prix,VER,Red Bull Racing,4,MEDIUM,4,86.075,46.8,28.8,1.694
+Hungarian Grand Prix,VER,Red Bull Racing,5,MEDIUM,5,83.979,46.8,28.8,-0.402
+Hungarian Grand Prix,VER,Red Bull Racing,6,MEDIUM,6,84.255,46.7,28.9,-0.126
+Hungarian Grand Prix,VER,Red Bull Racing,7,MEDIUM,7,84.38,47.4,28.9,-0.001
+Hungarian Grand Prix,VER,Red Bull Racing,8,MEDIUM,8,84.292,47.5,28.9,-0.089
+Hungarian Grand Prix,VER,Red Bull Racing,9,MEDIUM,9,84.444,46.8,28.8,0.063
+Hungarian Grand Prix,VER,Red Bull Racing,10,MEDIUM,10,84.514,46.5,28.8,0.133
+Hungarian Grand Prix,VER,Red Bull Racing,11,MEDIUM,11,84.374,45.0,28.9,-0.007
+Hungarian Grand Prix,VER,Red Bull Racing,12,MEDIUM,12,84.422,43.9,29.0,0.041
+Hungarian Grand Prix,VER,Red Bull Racing,13,MEDIUM,13,84.769,43.4,29.0,0.388
+Hungarian Grand Prix,VER,Red Bull Racing,14,MEDIUM,14,84.752,44.1,28.9,0.371
+Hungarian Grand Prix,VER,Red Bull Racing,15,MEDIUM,15,84.538,44.1,28.8,0.157
+Hungarian Grand Prix,VER,Red Bull Racing,16,MEDIUM,16,84.778,42.7,28.9,0.397
+Hungarian Grand Prix,VER,Red Bull Racing,17,MEDIUM,17,84.69,44.4,28.9,0.309
+Hungarian Grand Prix,VER,Red Bull Racing,18,MEDIUM,18,84.691,45.2,28.9,0.31
+Hungarian Grand Prix,VER,Red Bull Racing,19,MEDIUM,19,84.523,45.1,29.0,0.142
+Hungarian Grand Prix,VER,Red Bull Racing,20,MEDIUM,20,84.501,44.5,29.3,0.12
+Hungarian Grand Prix,VER,Red Bull Racing,23,HARD,2,82.769,42.3,29.2,-1.612
+Hungarian Grand Prix,VER,Red Bull Racing,24,HARD,3,82.791,42.1,29.1,-1.59
+Hungarian Grand Prix,VER,Red Bull Racing,25,HARD,4,82.782,40.9,29.0,-1.599
+Hungarian Grand Prix,VER,Red Bull Racing,26,HARD,5,82.716,40.8,28.9,-1.665
+Hungarian Grand Prix,VER,Red Bull Racing,27,HARD,6,82.655,40.9,28.8,-1.726
+Hungarian Grand Prix,VER,Red Bull Racing,28,HARD,7,82.763,40.9,28.7,-1.618
+Hungarian Grand Prix,VER,Red Bull Racing,29,HARD,8,82.807,41.0,28.6,-1.574
+Hungarian Grand Prix,VER,Red Bull Racing,30,HARD,9,83.15,41.0,28.7,-1.231
+Hungarian Grand Prix,VER,Red Bull Racing,31,HARD,10,83.416,40.7,28.6,-0.965
+Hungarian Grand Prix,VER,Red Bull Racing,32,HARD,11,83.134,40.4,28.6,-1.247
+Hungarian Grand Prix,VER,Red Bull Racing,33,HARD,12,83.585,40.9,28.7,-0.796
+Hungarian Grand Prix,VER,Red Bull Racing,34,HARD,13,84.275,40.9,28.8,-0.106
+Hungarian Grand Prix,VER,Red Bull Racing,35,HARD,14,85.757,41.6,28.9,1.376
+Hungarian Grand Prix,VER,Red Bull Racing,36,HARD,15,84.08,43.8,29.3,-0.301
+Hungarian Grand Prix,VER,Red Bull Racing,37,HARD,16,84.491,44.5,29.3,0.11
+Hungarian Grand Prix,VER,Red Bull Racing,38,HARD,17,85.536,44.8,29.4,1.155
+Hungarian Grand Prix,VER,Red Bull Racing,39,HARD,18,84.675,45.6,29.4,0.294
+Hungarian Grand Prix,VER,Red Bull Racing,40,HARD,19,85.005,46.3,29.5,0.624
+Hungarian Grand Prix,VER,Red Bull Racing,41,HARD,20,83.221,46.1,29.6,-1.16
+Hungarian Grand Prix,VER,Red Bull Racing,42,HARD,21,83.392,46.2,29.7,-0.989
+Hungarian Grand Prix,VER,Red Bull Racing,43,HARD,22,83.393,46.6,29.8,-0.988
+Hungarian Grand Prix,VER,Red Bull Racing,44,HARD,23,83.717,46.7,29.8,-0.664
+Hungarian Grand Prix,VER,Red Bull Racing,45,HARD,24,83.827,46.6,29.7,-0.554
+Hungarian Grand Prix,VER,Red Bull Racing,46,HARD,25,84.003,47.0,29.6,-0.378
+Hungarian Grand Prix,VER,Red Bull Racing,47,HARD,26,84.228,47.1,29.6,-0.153
+Hungarian Grand Prix,VER,Red Bull Racing,48,HARD,27,84.253,46.1,29.7,-0.128
+Hungarian Grand Prix,VER,Red Bull Racing,51,MEDIUM,2,80.908,46.4,29.2,-3.473
+Hungarian Grand Prix,VER,Red Bull Racing,52,MEDIUM,3,81.171,44.9,29.2,-3.21
+Hungarian Grand Prix,VER,Red Bull Racing,53,MEDIUM,4,82.092,44.9,29.1,-2.289
+Hungarian Grand Prix,VER,Red Bull Racing,54,MEDIUM,5,82.292,45.2,29.1,-2.089
+Hungarian Grand Prix,VER,Red Bull Racing,55,MEDIUM,6,82.987,44.2,29.0,-1.394
+Hungarian Grand Prix,VER,Red Bull Racing,56,MEDIUM,7,82.774,43.9,29.0,-1.607
+Hungarian Grand Prix,VER,Red Bull Racing,57,MEDIUM,8,82.626,44.9,29.1,-1.755
+Hungarian Grand Prix,VER,Red Bull Racing,58,MEDIUM,9,82.195,45.8,29.4,-2.186
+Hungarian Grand Prix,VER,Red Bull Racing,59,MEDIUM,10,81.868,46.3,29.4,-2.513
+Hungarian Grand Prix,VER,Red Bull Racing,60,MEDIUM,11,82.483,46.4,29.6,-1.898
+Hungarian Grand Prix,VER,Red Bull Racing,61,MEDIUM,12,82.761,46.5,29.8,-1.62
+Hungarian Grand Prix,VER,Red Bull Racing,62,MEDIUM,13,83.09,46.9,29.8,-1.291
+Hungarian Grand Prix,VER,Red Bull Racing,64,MEDIUM,15,83.764,47.3,30.1,-0.617
+Hungarian Grand Prix,VER,Red Bull Racing,65,MEDIUM,16,82.803,47.6,30.1,-1.578
+Hungarian Grand Prix,VER,Red Bull Racing,66,MEDIUM,17,83.001,48.2,30.0,-1.38
+Hungarian Grand Prix,VER,Red Bull Racing,67,MEDIUM,18,82.83,48.2,30.0,-1.551
+Hungarian Grand Prix,VER,Red Bull Racing,68,MEDIUM,19,83.201,48.3,30.1,-1.18
+Hungarian Grand Prix,VER,Red Bull Racing,69,MEDIUM,20,83.183,48.1,30.3,-1.198
+Hungarian Grand Prix,VER,Red Bull Racing,70,MEDIUM,21,83.253,48.1,30.3,-1.128
+Hungarian Grand Prix,ZHO,Kick Sauber,2,MEDIUM,3,87.425,44.6,29.0,3.044
+Hungarian Grand Prix,ZHO,Kick Sauber,3,MEDIUM,4,86.13,44.6,28.9,1.749
+Hungarian Grand Prix,ZHO,Kick Sauber,4,MEDIUM,5,86.361,46.8,28.8,1.98
+Hungarian Grand Prix,ZHO,Kick Sauber,5,MEDIUM,6,86.498,46.8,28.8,2.117
+Hungarian Grand Prix,ZHO,Kick Sauber,6,MEDIUM,7,85.991,46.7,28.9,1.61
+Hungarian Grand Prix,ZHO,Kick Sauber,9,HARD,2,84.849,46.8,28.8,0.468
+Hungarian Grand Prix,ZHO,Kick Sauber,10,HARD,3,84.932,46.5,28.8,0.551
+Hungarian Grand Prix,ZHO,Kick Sauber,11,HARD,4,84.738,45.0,28.9,0.357
+Hungarian Grand Prix,ZHO,Kick Sauber,12,HARD,5,84.663,43.9,29.0,0.282
+Hungarian Grand Prix,ZHO,Kick Sauber,13,HARD,6,85.506,43.4,29.0,1.125
+Hungarian Grand Prix,ZHO,Kick Sauber,14,HARD,7,85.368,44.1,28.9,0.987
+Hungarian Grand Prix,ZHO,Kick Sauber,15,HARD,8,85.465,44.1,28.8,1.084
+Hungarian Grand Prix,ZHO,Kick Sauber,16,HARD,9,85.617,42.7,28.9,1.236
+Hungarian Grand Prix,ZHO,Kick Sauber,17,HARD,10,85.884,44.4,28.9,1.503
+Hungarian Grand Prix,ZHO,Kick Sauber,18,HARD,11,86.003,45.2,28.9,1.622
+Hungarian Grand Prix,ZHO,Kick Sauber,19,HARD,12,86.226,45.1,29.0,1.845
+Hungarian Grand Prix,ZHO,Kick Sauber,20,HARD,13,85.924,44.5,29.3,1.543
+Hungarian Grand Prix,ZHO,Kick Sauber,21,HARD,14,85.908,44.1,29.3,1.527
+Hungarian Grand Prix,ZHO,Kick Sauber,22,HARD,15,85.392,43.6,29.2,1.011
+Hungarian Grand Prix,ZHO,Kick Sauber,23,HARD,16,85.75,42.3,29.2,1.369
+Hungarian Grand Prix,ZHO,Kick Sauber,24,HARD,17,85.792,42.1,29.1,1.411
+Hungarian Grand Prix,ZHO,Kick Sauber,25,HARD,18,85.524,40.9,29.0,1.143
+Hungarian Grand Prix,ZHO,Kick Sauber,26,HARD,19,85.483,40.8,28.9,1.102
+Hungarian Grand Prix,ZHO,Kick Sauber,27,HARD,20,85.396,40.9,28.8,1.015
+Hungarian Grand Prix,ZHO,Kick Sauber,28,HARD,21,85.696,40.9,28.7,1.315
+Hungarian Grand Prix,ZHO,Kick Sauber,29,HARD,22,85.689,41.0,28.6,1.308
+Hungarian Grand Prix,ZHO,Kick Sauber,30,HARD,23,85.667,41.0,28.7,1.286
+Hungarian Grand Prix,ZHO,Kick Sauber,31,HARD,24,85.594,40.7,28.6,1.213
+Hungarian Grand Prix,ZHO,Kick Sauber,32,HARD,25,86.575,40.4,28.6,2.194
+Hungarian Grand Prix,ZHO,Kick Sauber,33,HARD,26,86.843,40.9,28.7,2.462
+Hungarian Grand Prix,ZHO,Kick Sauber,34,HARD,27,87.856,40.9,28.8,3.475
+Hungarian Grand Prix,ZHO,Kick Sauber,35,HARD,28,88.287,41.6,28.9,3.906
+Hungarian Grand Prix,ZHO,Kick Sauber,38,HARD,2,83.487,44.8,29.4,-0.894
+Hungarian Grand Prix,ZHO,Kick Sauber,39,HARD,3,84.258,45.6,29.4,-0.123
+Hungarian Grand Prix,ZHO,Kick Sauber,40,HARD,4,84.367,46.3,29.5,-0.014
+Hungarian Grand Prix,ZHO,Kick Sauber,41,HARD,5,84.328,46.1,29.6,-0.053
+Hungarian Grand Prix,ZHO,Kick Sauber,42,HARD,6,83.699,46.2,29.7,-0.682
+Hungarian Grand Prix,ZHO,Kick Sauber,43,HARD,7,84.215,46.6,29.8,-0.166
+Hungarian Grand Prix,ZHO,Kick Sauber,44,HARD,8,84.212,46.7,29.8,-0.169
+Hungarian Grand Prix,ZHO,Kick Sauber,45,HARD,9,85.811,46.6,29.7,1.43
+Hungarian Grand Prix,ZHO,Kick Sauber,46,HARD,10,84.074,47.0,29.6,-0.307
+Hungarian Grand Prix,ZHO,Kick Sauber,47,HARD,11,88.073,47.1,29.6,3.692
+Hungarian Grand Prix,ZHO,Kick Sauber,48,HARD,12,83.851,46.1,29.7,-0.53
+Hungarian Grand Prix,ZHO,Kick Sauber,49,HARD,13,83.865,45.1,29.5,-0.516
+Hungarian Grand Prix,ZHO,Kick Sauber,50,HARD,14,85.962,46.1,29.3,1.581
+Hungarian Grand Prix,ZHO,Kick Sauber,51,HARD,15,85.897,46.4,29.2,1.516
+Hungarian Grand Prix,ZHO,Kick Sauber,52,HARD,16,84.167,44.9,29.2,-0.214
+Hungarian Grand Prix,ZHO,Kick Sauber,53,HARD,17,84.213,44.9,29.1,-0.168
+Hungarian Grand Prix,ZHO,Kick Sauber,54,HARD,18,84.092,45.2,29.1,-0.289
+Hungarian Grand Prix,ZHO,Kick Sauber,55,HARD,19,84.017,44.2,29.0,-0.364
+Hungarian Grand Prix,ZHO,Kick Sauber,56,HARD,20,84.175,43.9,29.0,-0.206
+Hungarian Grand Prix,ZHO,Kick Sauber,57,HARD,21,83.986,44.9,29.1,-0.395
+Hungarian Grand Prix,ZHO,Kick Sauber,58,HARD,22,84.307,45.8,29.4,-0.074
+Hungarian Grand Prix,ZHO,Kick Sauber,59,HARD,23,87.184,46.3,29.4,2.803
+Hungarian Grand Prix,ZHO,Kick Sauber,60,HARD,24,86.62,46.4,29.6,2.239
+Hungarian Grand Prix,ZHO,Kick Sauber,62,HARD,26,84.772,46.9,29.8,0.391
+Hungarian Grand Prix,ZHO,Kick Sauber,63,HARD,27,85.305,46.7,30.1,0.924
+Hungarian Grand Prix,ZHO,Kick Sauber,64,HARD,28,84.986,47.3,30.1,0.605
+Hungarian Grand Prix,ZHO,Kick Sauber,65,HARD,29,84.72,47.6,30.1,0.339
+Hungarian Grand Prix,ZHO,Kick Sauber,66,HARD,30,84.826,48.2,30.0,0.445
+Hungarian Grand Prix,ZHO,Kick Sauber,67,HARD,31,85.652,48.2,30.0,1.271
+Hungarian Grand Prix,ZHO,Kick Sauber,68,HARD,32,84.973,48.3,30.1,0.592
+Hungarian Grand Prix,ZHO,Kick Sauber,69,HARD,33,86.387,48.1,30.3,2.006
