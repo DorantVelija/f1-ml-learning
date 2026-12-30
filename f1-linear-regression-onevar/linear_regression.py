@@ -24,18 +24,20 @@ def Gradient(w, b, x_list, y_list):
     return dw, db
 
 
-def GradientDescent(start_w, start_b, x, alpha, x_list, y_list, steps):
+def GradientDescent(start_w, start_b, x, alpha, x_list, y_list, steps, print_rate = 100, save_rate = 1):
     errors = []
     w = start_w
     b = start_b
     for i in range(steps):
-        if i % 100 == 0:
+        if i % print_rate == 0:
             print(f"w: {w} b: {b} Step: {i}, Score: {J(w, b, x_list, y_list)}")
-        errors.append([J(w, b, x_list, y_list), w, b])
+        if i % save_rate == 0:
+            errors.append([J(w, b, x_list, y_list), w, b])
         dw, db = Gradient(w, b, x_list, y_list)
         w = w - alpha * dw
         b = b - alpha * db
 
+    errors.append([J(w, b, x_list, y_list), w, b])
     min_found_index = 0
     for i in range(len(errors)):
         if errors[i][0] < errors[min_found_index][0]:
@@ -44,8 +46,8 @@ def GradientDescent(start_w, start_b, x, alpha, x_list, y_list, steps):
     return errors[min_found_index], errors
 
 
-def LinearRegression(x, alpha, x_list, y_list, steps):
-    [j, w, b], errors = GradientDescent(0, 0, x, alpha, x_list, y_list, steps)
+def LinearRegression(x, alpha, x_list, y_list, steps, print_rate = 100, save_rate = 1):
+    [j, w, b], errors = GradientDescent(0, 0, x, alpha, x_list, y_list, steps, print_rate, save_rate)
     print("\n")
     print(f"Prediction: {F(w, b, x)} for w: {w} b: {b} error: {j}")
-    return errors
+    return [j,w,b, F(w, b, x)], errors

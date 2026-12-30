@@ -20,3 +20,17 @@ fastest_laps = df.groupby("Driver", as_index=False)["LapTimeSec"].min()
 ```
 
 ![Fastest Laps Per Driver](f1-linear-regression-onevar/figures/fastest_laps_driver.png)
+
+## Fitted this to real data from Daniel Ricciardo, with input 44C, however I need to figure out why error rate is still quite high.
+![Fastest Laps Per Driver](f1-linear-regression-onevar/figures/descent_alpha_1e-06_ricciardo.png)
+
+I also added some nicer formatting, most importantly 
+```python
+def GradientDescent(start_w, start_b, x, alpha, x_list, y_list, steps, print_rate = 100, save_rate = 1):
+```
+to limit printing and saving error logs. 
+
+## more formatting... 
+```python 
+def sec_to_minsec(x):
+```
