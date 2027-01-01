@@ -18,7 +18,7 @@ def sec_to_minsec(x):
 
 df = pd.read_csv("data/hungary_2024.csv")
 
-# %% Figure One
+# %% Figure One - Best lap time by driver
 fastest_laps = df.groupby("Driver", as_index=False)["LapTimeSec"].min()
 fastest_laps = fastest_laps.sort_values("LapTimeSec")
 fastest_laps["LapTimeFormatted"] = fastest_laps["LapTimeSec"].apply(sec_to_minsec)
@@ -35,7 +35,7 @@ plt.show()
 
 alpha = 5.0e-2
 
-# %% Figure Two
+# %% Figure Two - Gradient Descent at work on a test data set, hidden function 2x.
 alpha = 5.0e-2
 x = 4
 [j, w, b, y], errors = linear_regression.LinearRegression(x, alpha, [1, 2, 3], [2, 4, 6], 1000, 100, 1)
@@ -53,14 +53,15 @@ ax.set_title("Gradient Descent path taken (moving w and b), for the lowest cost 
 plt.savefig(f"figures/descent_alpha_{alpha}_testdata.png", dpi=200)
 plt.show()
 
-# %% Figure Three and Four
+# %% Figure Three - Gradient Descent for Ricciardo laps, track temp vs laptime
 df = pd.read_csv("data/hungary_2024.csv")
-alpha = 1.0e-6
+alpha = 5.0e-4
 x = 44.0  # for this track temp xo.
 
 ric_laps = df[df["Driver"] == "RIC"][["LapTimeSec", "TrackTemp"]]
+
 [j, w, b, y], ric_error_rate = linear_regression.LinearRegression(x, alpha, ric_laps["TrackTemp"].tolist(),
-                                                                  ric_laps["LapTimeSec"].tolist(), 100000, 1000, 10)
+                                                                  ric_laps["LapTimeSec"].tolist(), 5000000, 10000, 3000)
 
 costs_ric, ws_ric, bs_ric = zip(*ric_error_rate)
 fig = plt.figure(figsize=(8, 6))

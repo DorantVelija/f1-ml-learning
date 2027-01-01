@@ -22,7 +22,7 @@ fastest_laps = df.groupby("Driver", as_index=False)["LapTimeSec"].min()
 ![Fastest Laps Per Driver](f1-linear-regression-onevar/figures/fastest_laps_driver.png)
 
 ## Fitted this to real data from Daniel Ricciardo, with input 44C, however I need to figure out why error rate is still quite high.
-![Fastest Laps Per Driver](f1-linear-regression-onevar/figures/descent_alpha_1e-06_ricciardo.png)
+![Lap Prediction Ricciardo at 10,000 steps](f1-linear-regression-onevar/figures/descent_alpha_1e-06_ricciardo.png)
 
 I also added some nicer formatting, most importantly 
 ```python
@@ -34,3 +34,18 @@ to limit printing and saving error logs.
 ```python 
 def sec_to_minsec(x):
 ```
+
+
+## January 1st. Happy new year! 
+anyway, I adjusted the parameters to the following:
+```python
+LinearRegression(x, alpha, ric_laps["TrackTemp"].tolist(), ric_laps["LapTimeSec"].tolist(), 5000000, 10000, 3000)
+```
+5 million steps, 10,000 printing rate, 3000 saving rate (for the graphing of descent movement in 3d space) 
+```python
+ alpha = 5.0e-4
+```
+
+Which gave out 
+![Lap Prediction Ricciardo at 10,000 steps](f1-linear-regression-onevar/figures/descent_alpha_0.0005_ricciardo.png)
+#### With: ```Prediction: 84.75224694512279 for w: 0.07800615693957327 b: 81.31997603978157 error: 0.6658819090247927```
