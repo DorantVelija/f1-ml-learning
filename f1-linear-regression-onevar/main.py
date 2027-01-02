@@ -87,10 +87,10 @@ first_bs, *rest_bs = bs_ric
 
 fig = plt.figure(figsize=(8, 6))
 ax1 = fig.add_subplot()
-ax1.set_title("Gradient Descent Error Rate (Error (x) vs. Bs (y), Ws as Colour)")
-sctr = ax1.scatter(x=errors_axis, y=rest_bs, c=rest_ws, cmap='RdYlGn')
+ax1.set_title("Gradient Descent Error Rate (Bs (x) vs. Error (y), Ws as Colour)")
+sctr = ax1.scatter(x=rest_bs, y=errors_axis, c=rest_ws, cmap='RdYlGn')
 plt.colorbar(sctr, ax=ax1, format='%f')
 ax1.set_yscale('log')
-plt.savefig(f"figures/error_rate_x_{alpha}_ricciardo.png", dpi=200)
+plt.savefig(f"figures/error_rate_{alpha}_ricciardo.png", dpi=200)
 
 plt.show()
