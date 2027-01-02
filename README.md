@@ -86,5 +86,5 @@ Prediction: 84.75224694512279 for w: 0.07800615693957327 b: 81.31997603978157 er
 Some graphs of the error rate on 2 million steps, not sure which one is more useful/ easier to look at. I'm trying my hardest with matplotlib :p 
 <p align="center">
   <img src="f1-linear-regression-onevar/figures/error_rate_0.0005_ricciardo.png" width="48%" />
-  <img src="f1-linear-regression-onevar/figures/error_rate_r_0.0005_ricciardo.png" width="48%" />
+  <img src="f1-linear-regression-onevar/figures/error_rate_x_0.0005_ricciardo.png" width="48%" />
 </p>
