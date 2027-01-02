@@ -20,17 +20,22 @@ As of right now, I just want to check simple **tyre temperature** versus **lap-t
 
 ## Figures as of now
 
-I have just completed the implementation, and tested with some data. Plotted the data in a 3d space to see how `w` and `b` change over time, coming to the settled cost score.
-
-![Cost Score](f1-linear-regression-onevar/figures/descent_alpha_0.05_testdata.png)
-
-### Fastest time by driver :)
+I have just completed the implementation, and tested with some data. Plotted the data in a 3d space to see how `w` and `b` change over time, coming to the settled cost score. Fastest time by driver plotted aswell :)
 
 ```python
 fastest_laps = df.groupby("Driver", as_index=False)["LapTimeSec"].min()
 ```
 
-![Fastest Laps Per Driver](f1-linear-regression-onevar/figures/fastest_laps_driver.png)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="f1-linear-regression-onevar/figures/descent_alpha_0.05_testdata.png" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <img src="f1-linear-regression-onevar/figures/fastest_laps_driver.png" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -77,3 +82,9 @@ Which gave out
 ```
 Prediction: 84.75224694512279 for w: 0.07800615693957327 b: 81.31997603978157 error: 0.6658819090247927
 ```
+
+Some graphs of the error rate on 2 million steps, not sure which one is more useful/ easier to look at. I'm trying my hardest with matplotlib :p 
+<p align="center">
+  <img src="f1-linear-regression-onevar/figures/error_rate_0.0005_ricciardo.png" width="48%" />
+  <img src="f1-linear-regression-onevar/figures/error_rate_x_0.0005_ricciardo.png" width="48%" />
+</p>

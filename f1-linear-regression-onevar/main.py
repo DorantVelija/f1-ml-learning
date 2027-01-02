@@ -61,7 +61,7 @@ x = 44.0  # for this track temp xo.
 ric_laps = df[df["Driver"] == "RIC"][["LapTimeSec", "TrackTemp"]]
 
 [j, w, b, y], ric_error_rate = linear_regression.LinearRegression(x, alpha, ric_laps["TrackTemp"].tolist(),
-                                                                  ric_laps["LapTimeSec"].tolist(), 5000000, 10000, 3000)
+                                                                  ric_laps["LapTimeSec"].tolist(), 2000000, 10000, 10)
 
 costs_ric, ws_ric, bs_ric = zip(*ric_error_rate)
 fig = plt.figure(figsize=(8, 6))
@@ -78,4 +78,19 @@ ax.set_title(
     color="#00843D"
 )
 plt.savefig(f"figures/descent_alpha_{alpha}_ricciardo.png", dpi=200)
+plt.show()
+
+errors_axis = [row[0] for row in ric_error_rate]
+errors_axis.pop(0)
+first_ws, *rest_ws = ws_ric
+first_bs, *rest_bs = bs_ric
+
+fig = plt.figure(figsize=(8, 6))
+ax1 = fig.add_subplot()
+ax1.set_title("Gradient Descent Error Rate (Error (x) vs. Bs (y), Ws as Colour)")
+sctr = ax1.scatter(x=errors_axis, y=rest_bs, c=rest_ws, cmap='RdYlGn')
+plt.colorbar(sctr, ax=ax1, format='%f')
+ax1.set_yscale('log')
+plt.savefig(f"figures/error_rate_x_{alpha}_ricciardo.png", dpi=200)
+
 plt.show()
